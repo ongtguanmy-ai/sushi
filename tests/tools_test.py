@@ -187,6 +187,80 @@ class AudioSyncAndBuildTests(unittest.TestCase):
             with self.assertRaises(ValueError):
                 build.validate_repo(root)
 
+    def test_gemini_tts_payload_extraction_and_resume_skip(self) -> None:
+        import base64
+        import generate_audio_gemini  # type: ignore  # noqa: E402
+
+        payload = generate_audio_gemini.build_tts_payload(
+            "すみません、よにんです。",
+            voice="Iapetus",
+            role="traveler",
+        )
+        self.assertEqual(payload["model"], "gemini-3.8-flash-tts")
+        self.assertEqual(payload["store"], False)
+        self.assertEqual(payload["response_format"]["mime_type"], "audio/wav")
+        self.assertEqual(payload["generation_config"]["speech_config"], [{"voice": "Iapetus"}])
+        self.assertIn("speech_metadata", payload["input"][0]["content"][0]["annotations"][0]["type"])
+
+        wav_bytes = b"RIFFfakewavbytes"
+        fake_resp = {
+            "id": "int_test_1",
+            "steps": [
+                {
+                    "type": "model_output",
+                    "content": [
+                        {
+                            "type": "audio",
+                            "mime_type": "audio/wav",
+                            "data": base64.b64encode(wav_bytes).decode("ascii"),
+                        }
+                    ],
+                }
+            ],
+        }
+        got_bytes, got_mime = generate_audio_gemini.extract_audio_bytes(fake_resp)
+        self.assertEqual(got_bytes, wav_bytes)
+        self.assertEqual(got_mime, "audio/wav")
+
+        with tempfile.TemporaryDirectory() as tmp:
+            root = self.make_fixture_repo(tmp)
+            clips = audio_sync.extract_clips(root)[:2]
+            c0, c1 = clips[0], clips[1]
+            # Mark c0 as already synced and up to date
+            (root / "audio" / f"{c0['id']}.mp3").write_bytes(b"existing")
+            (root / "audio" / "manifest.json").write_text(
+                json.dumps({"clips": {c0["id"]: {"sourceHash": c0["sourceHash"], "stale": False}}}),
+                encoding="utf-8",
+            )
+            calls = []
+
+            def fake_http(url, api_key, *, payload=None, timeout=90):
+                calls.append(url)
+                return fake_resp
+
+            def fake_ff(ffmpeg_bin, wav_path, mp3_path):
+                mp3_path.write_bytes(b"ID3newmp3")
+
+            with (
+                mock.patch.dict(generate_audio_gemini.os.environ, {"GEMINI_API_KEY": "test-key-xyz"}),
+                mock.patch.object(generate_audio_gemini.shutil, "which", return_value="/usr/bin/ffmpeg"),
+                mock.patch.object(generate_audio_gemini, "http_json", side_effect=fake_http),
+                mock.patch.object(generate_audio_gemini, "wav_to_mp3", side_effect=fake_ff),
+            ):
+                res = generate_audio_gemini.generate_batch(
+                    root=root,
+                    target_clips=clips,
+                    out_dir=root / "audio",
+                    traveler_voice="Iapetus",
+                    local_voice="Sulafat",
+                )
+            self.assertEqual(res, {"generated": 1, "skipped": 1})
+            self.assertEqual(len(calls), 1)
+            self.assertTrue((root / "audio" / f"{c1['id']}.mp3").is_file())
+            sidecar = json.loads((root / "audio" / "voices.json").read_text(encoding="utf-8"))
+            self.assertEqual(sidecar["provider"], "gemini-tts")
+            self.assertEqual(sidecar["clips"][c1["id"]]["requestId"], "int_test_1")
+
 
 if __name__ == "__main__":
     unittest.main()

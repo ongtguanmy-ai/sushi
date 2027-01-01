@@ -1,11 +1,11 @@
 {
   "version": 1,
   "locale": "ja-JP",
-  "modelId": "eleven_multilingual_v2",
+  "modelId": "gemini-3.8-flash-tts",
   "outputFormat": "mp3_44100_64",
-  "generatedAt": "2027-01-01T20:26:51.841872Z",
+  "generatedAt": "2027-01-01T20:44:42.723867Z",
   "totalClips": 111,
-  "totalCharacters": 1308,
+  "totalCharacters": 1201,
   "clips": [
     {
       "id": "s1_ohayou",
@@ -20,14 +20,14 @@
     },
     {
       "id": "s1_onigiri",
-      "text": "さけのおにぎりをふたつください。",
+      "text": "鮭のおにぎりをふたつください。",
       "voice": "traveler",
       "sceneId": "s1",
       "kind": "line",
       "audioUrl": "audio/s1_onigiri.mp3",
       "slowUrl": "audio/s1_onigiri_slow.mp3",
-      "sourceHash": "67a1bb7977312742bb392c8554c56d11ca2fbf674a7147cd46cf41d1d380e1be",
-      "charCount": 16
+      "sourceHash": "e94aefc431676c7aec70e2acb1b79188463bbcb12689dab6e82071850d27dd4f",
+      "charCount": 15
     },
     {
       "id": "s1_kore_kudasai",
@@ -64,135 +64,135 @@
     },
     {
       "id": "s1_tennai",
-      "text": "てんないでたべます。",
+      "text": "店内で食べます。",
       "voice": "traveler",
       "sceneId": "s1",
       "kind": "line",
       "audioUrl": "audio/s1_tennai.mp3",
       "slowUrl": "audio/s1_tennai_slow.mp3",
-      "sourceHash": "f3e259757da2d0ed8abb0d24e402dfdb0afa12b8ecd5159518979eafccf83009",
-      "charCount": 10
+      "sourceHash": "03a0282e09c6546eb79d5e6eac372a5ae7bc1758639cfa03ee1de4ca62d04601",
+      "charCount": 8
     },
     {
       "id": "s1_mochi_kaeri",
-      "text": "もちかえりでおねがいします。",
+      "text": "持ち帰りでお願いします。",
       "voice": "traveler",
       "sceneId": "s1",
       "kind": "line",
       "audioUrl": "audio/s1_mochi_kaeri.mp3",
       "slowUrl": "audio/s1_mochi_kaeri_slow.mp3",
-      "sourceHash": "b3de248e04b672bc2618a61680f865fb1768de5e04a911382d0fe7d791e88bed",
-      "charCount": 14
+      "sourceHash": "d367170f00f7993db82ee83fbb9eba9eeb6733ec050d7d3f34313869036d1db9",
+      "charCount": 12
     },
     {
       "id": "s1_fukuro_iranai",
-      "text": "ふくろはいりません。",
+      "text": "袋はいりません。",
       "voice": "traveler",
       "sceneId": "s1",
       "kind": "line",
       "audioUrl": "audio/s1_fukuro_iranai.mp3",
       "slowUrl": "audio/s1_fukuro_iranai_slow.mp3",
-      "sourceHash": "61b325952cec480b8998468b033668325e58cca4b029df8ca7adb48e09cf5434",
-      "charCount": 10
+      "sourceHash": "44994f0fa8c5319696d433d6ce14cb095f617f5b4def8c1a312322269992370e",
+      "charCount": 8
     },
     {
       "id": "s1_ikura",
-      "text": "ぜんぶでいくらですか？",
+      "text": "全部でいくらですか？",
       "voice": "traveler",
       "sceneId": "s1",
       "kind": "line",
       "audioUrl": "audio/s1_ikura.mp3",
       "slowUrl": "audio/s1_ikura_slow.mp3",
-      "sourceHash": "931ac699e2b734f723b3be18be2274061d5f568314d915cc5b8bc52010b485a9",
-      "charCount": 11
+      "sourceHash": "0207d2e484853ac35d5d078010f7c01e5b222a13bbf656e20dfadacbd56cae31",
+      "charCount": 10
     },
     {
       "id": "s1_kaado",
-      "text": "カードではらえますか？",
+      "text": "カードで払えますか？",
       "voice": "traveler",
       "sceneId": "s1",
       "kind": "line",
       "audioUrl": "audio/s1_kaado.mp3",
       "slowUrl": "audio/s1_kaado_slow.mp3",
-      "sourceHash": "2cb2b9f07ca31f13d523c719d35fffdd3d7289c47d84e88fa714a89c29cb7044",
-      "charCount": 11
+      "sourceHash": "97df15e2fbc546006d868ffc75589a694f91839e7f267e1b63c2a0018b63dfae",
+      "charCount": 10
     },
     {
-      "id": "s2_sumimasen_futari",
-      "text": "すみません、ふたりです。",
+      "id": "s2_sumimasen_yonin",
+      "text": "すみません、よにんです。",
       "voice": "traveler",
       "sceneId": "s2",
       "kind": "line",
-      "audioUrl": "audio/s2_sumimasen_futari.mp3",
-      "slowUrl": "audio/s2_sumimasen_futari_slow.mp3",
-      "sourceHash": "a22effde30a6773c1b3b7a80b5f2d263db64b2ff618164f5976eac311e7fef8f",
+      "audioUrl": "audio/s2_sumimasen_yonin.mp3",
+      "slowUrl": "audio/s2_sumimasen_yonin_slow.mp3",
+      "sourceHash": "1b269a339ff6f49e76439d45063eb46d617484b7e6935d84c6b21880f1d162df",
       "charCount": 12
     },
     {
       "id": "s2_eigo_menu",
-      "text": "えいごのメニューはありますか？",
+      "text": "英語のメニューはありますか？",
       "voice": "traveler",
       "sceneId": "s2",
       "kind": "line",
       "audioUrl": "audio/s2_eigo_menu.mp3",
       "slowUrl": "audio/s2_eigo_menu_slow.mp3",
-      "sourceHash": "94600e66e65bc398c1f8da0673abd924379014da3d8b2c79512afd37f235d5a4",
-      "charCount": 15
+      "sourceHash": "9277fe273b98c76662dbfd9f170f26903e7f7f1a967bd75a17951acf27ffd319",
+      "charCount": 14
     },
     {
       "id": "s2_omizu",
-      "text": "おみずをおねがいします。",
+      "text": "おみずをお願いします。",
       "voice": "traveler",
       "sceneId": "s2",
       "kind": "line",
       "audioUrl": "audio/s2_omizu.mp3",
       "slowUrl": "audio/s2_omizu_slow.mp3",
-      "sourceHash": "b9c54c8a84c63779dfa52a1cc8d11406620f0bea83fc0986a3af005ca00b0897",
-      "charCount": 12
+      "sourceHash": "40949fe379ed9dd06ca730252016580cf98df84e94c8e65d52672a1af8912bb0",
+      "charCount": 11
     },
     {
       "id": "s2_kore_onegai",
-      "text": "おすすめはなんですか？",
+      "text": "おすすめは何ですか？",
       "voice": "traveler",
       "sceneId": "s2",
       "kind": "line",
       "audioUrl": "audio/s2_kore_onegai.mp3",
       "slowUrl": "audio/s2_kore_onegai_slow.mp3",
-      "sourceHash": "24845dc9d5e8aef298e7f64efacf7e7246b9aebd54fb074c1ec9a2211b9e5a85",
-      "charCount": 11
+      "sourceHash": "4bc60e1286ee314e55cc5d56ea2ad5f0b97f4589a5f99132476dc7f0a6ecf585",
+      "charCount": 10
     },
     {
-      "id": "s2_biiru",
-      "text": "なまビールをひとつおねがいします。",
+      "id": "s2_juice",
+      "text": "オレンジジュースをふたつお願いします。",
       "voice": "traveler",
       "sceneId": "s2",
       "kind": "line",
-      "audioUrl": "audio/s2_biiru.mp3",
-      "slowUrl": "audio/s2_biiru_slow.mp3",
-      "sourceHash": "47539641a195241596c62be9bf41c577153d8e50a5b48bdf8ba378d70c822924",
-      "charCount": 17
+      "audioUrl": "audio/s2_juice.mp3",
+      "slowUrl": "audio/s2_juice_slow.mp3",
+      "sourceHash": "004a6c8994bd1cfc8e44eb896096e9d31c941b6e919562715259803f81a0a680",
+      "charCount": 19
     },
     {
-      "id": "s2_vegetarian",
-      "text": "おにくとおさかなはたべられません。",
+      "id": "s2_no_wasabi",
+      "text": "わさび抜きでお願いします。",
       "voice": "traveler",
       "sceneId": "s2",
       "kind": "line",
-      "audioUrl": "audio/s2_vegetarian.mp3",
-      "slowUrl": "audio/s2_vegetarian_slow.mp3",
-      "sourceHash": "316413724eed561bf3e7c7679a7aca873495339d2c87298928eb22b140df5358",
-      "charCount": 17
+      "audioUrl": "audio/s2_no_wasabi.mp3",
+      "slowUrl": "audio/s2_no_wasabi_slow.mp3",
+      "sourceHash": "82c83ec04b0f2b69da45f31956c25352733b47bf662e65807cad47230e220350",
+      "charCount": 13
     },
     {
-      "id": "s2_allergy",
-      "text": "ピーナッツのアレルギーがあります。",
+      "id": "s2_kids_plates",
+      "text": "子供用の取り皿とフォークはありますか？",
       "voice": "traveler",
       "sceneId": "s2",
       "kind": "line",
-      "audioUrl": "audio/s2_allergy.mp3",
-      "slowUrl": "audio/s2_allergy_slow.mp3",
-      "sourceHash": "3b975772b2183314916eeeca8905ddead0205984d0a3c6dfdf1c148359d6cb1f",
-      "charCount": 17
+      "audioUrl": "audio/s2_kids_plates.mp3",
+      "slowUrl": "audio/s2_kids_plates_slow.mp3",
+      "sourceHash": "af5259c897b022a0201062ff78e8f164a26603477647e9f25d1074b445b4f183",
+      "charCount": 19
     },
     {
       "id": "s2_oishii",
@@ -207,14 +207,14 @@
     },
     {
       "id": "s2_okaikei",
-      "text": "おかいけいおねがいします。",
+      "text": "お会計お願いします。",
       "voice": "traveler",
       "sceneId": "s2",
       "kind": "line",
       "audioUrl": "audio/s2_okaikei.mp3",
       "slowUrl": "audio/s2_okaikei_slow.mp3",
-      "sourceHash": "e9f55670014b52c3eaa53dcbb9a2a7eb41e0f2c974da81c05229955b360d0d87",
-      "charCount": 13
+      "sourceHash": "0553d93805c6b541fcb7fdefe33fe204de4fb45daf8cf4f61ff17a297e2bae1b",
+      "charCount": 10
     },
     {
       "id": "s2_gochisousama",
@@ -229,47 +229,47 @@
     },
     {
       "id": "s3_kippu",
-      "text": "すみません、しんじゅくまでのきっぷをください。",
+      "text": "すみません、新宿までの切符をください。",
       "voice": "traveler",
       "sceneId": "s3",
       "kind": "line",
       "audioUrl": "audio/s3_kippu.mp3",
       "slowUrl": "audio/s3_kippu_slow.mp3",
-      "sourceHash": "9deef349efacee02bb63046730e8aad80fcff4910e39501b6027cf27e2c3c91d",
-      "charCount": 23
+      "sourceHash": "5964e21f4914afdb9c74a7dd0e7ea7b788214cc0622602a6b40b6c97024516e5",
+      "charCount": 19
     },
     {
       "id": "s3_shinjuku",
-      "text": "きょうとえきにいきたいです。",
+      "text": "京都駅に行きたいです。",
       "voice": "traveler",
       "sceneId": "s3",
       "kind": "line",
       "audioUrl": "audio/s3_shinjuku.mp3",
       "slowUrl": "audio/s3_shinjuku_slow.mp3",
-      "sourceHash": "d57b6b9c48b82f382588b4e04b0ae12871e4e976f0737f29b21237ed1f612337",
-      "charCount": 14
+      "sourceHash": "139653068174669229f9e9d642065544334ce36f78628692c154cc5672df242d",
+      "charCount": 11
     },
     {
       "id": "s3_chikai",
-      "text": "ここからちかいですか？",
+      "text": "ここから近いですか？",
       "voice": "traveler",
       "sceneId": "s3",
       "kind": "line",
       "audioUrl": "audio/s3_chikai.mp3",
       "slowUrl": "audio/s3_chikai_slow.mp3",
-      "sourceHash": "1d7b42b508c2752861afa36a63c1987c5ff35f1630e57f7d8df9ae5a0593fa87",
-      "charCount": 11
+      "sourceHash": "f7f71dafc5a917a7fb9f67885afe500bf03b5906146925c42ef3971a85647b24",
+      "charCount": 10
     },
     {
       "id": "s3_migi_hidari",
-      "text": "みぎですか、ひだりですか？",
+      "text": "右ですか、左ですか？",
       "voice": "traveler",
       "sceneId": "s3",
       "kind": "line",
       "audioUrl": "audio/s3_migi_hidari.mp3",
       "slowUrl": "audio/s3_migi_hidari_slow.mp3",
-      "sourceHash": "54368ba70a2218330f3b25667ba2fe445f8d3b2a49ed2fa4ebc1184715977418",
-      "charCount": 13
+      "sourceHash": "fc5bf2b67ef46d1010a0af371db216d4a0ee3d786c6c75f3c0a4e3574d5ed158",
+      "charCount": 10
     },
     {
       "id": "s3_massugu",
@@ -295,57 +295,57 @@
     },
     {
       "id": "s3_norikae",
-      "text": "どこでのりかえますか？",
+      "text": "どこで乗り換えますか？",
       "voice": "traveler",
       "sceneId": "s3",
       "kind": "line",
       "audioUrl": "audio/s3_norikae.mp3",
       "slowUrl": "audio/s3_norikae_slow.mp3",
-      "sourceHash": "c9df9ffb5e0619e073662b15da4fb0bbec03567158b613f81ad7f05050d6edff",
+      "sourceHash": "4fbc174331fad05a02e08120c59ee5419a8bc5a921f5a94a5009eed65e6b186a",
       "charCount": 11
     },
     {
       "id": "s3_koko_orimasu",
-      "text": "つぎでおります。",
+      "text": "次で降ります。",
       "voice": "traveler",
       "sceneId": "s3",
       "kind": "line",
       "audioUrl": "audio/s3_koko_orimasu.mp3",
       "slowUrl": "audio/s3_koko_orimasu_slow.mp3",
-      "sourceHash": "8c3477c2bc5a5267ec9a047f6254303fa11f042b2d4ebc622e1b10eb7d84ece1",
-      "charCount": 8
+      "sourceHash": "6d3e44f17baaaa399ee41750ca74e89c07008b27c50935af776e9b56a109302b",
+      "charCount": 7
     },
     {
       "id": "s3_taxi_juusho",
-      "text": "ここまでおねがいします。",
+      "text": "ここまでお願いします。",
       "voice": "traveler",
       "sceneId": "s3",
       "kind": "line",
       "audioUrl": "audio/s3_taxi_juusho.mp3",
       "slowUrl": "audio/s3_taxi_juusho_slow.mp3",
-      "sourceHash": "b4c2b1f5a6c5b147a27f1804350f74392d55d218317b391d81a57a34e042c916",
-      "charCount": 12
+      "sourceHash": "37449d335f5fb540c6757ac40d8ed6c1d9281cf7f7ab0610bfe0c9a10b992bed",
+      "charCount": 11
     },
     {
       "id": "s3_deguchi",
-      "text": "でぐちはどちらですか？",
+      "text": "出口はどちらですか？",
       "voice": "traveler",
       "sceneId": "s3",
       "kind": "line",
       "audioUrl": "audio/s3_deguchi.mp3",
       "slowUrl": "audio/s3_deguchi_slow.mp3",
-      "sourceHash": "e7efb2d4b9e4fdf6b1631f243b3f3311fa38b4a203d858fdc7a8a2864909e6ac",
-      "charCount": 11
+      "sourceHash": "e56851d65363b0ea2fef3756dc001c526c3223e008869776ea68cd1694a7d8ef",
+      "charCount": 10
     },
     {
       "id": "s4_mitemasu",
-      "text": "すみません、みているだけです。",
+      "text": "すみません、見ているだけです。",
       "voice": "traveler",
       "sceneId": "s4",
       "kind": "line",
       "audioUrl": "audio/s4_mitemasu.mp3",
       "slowUrl": "audio/s4_mitemasu_slow.mp3",
-      "sourceHash": "2b1b97af2e88fbac2a4617e4de81f915a227e20da659f3f12e0fbe2be44c74ce",
+      "sourceHash": "2b09234059524da3127d46e069e329c05a7c4e172b6042576f3ff414fe56874c",
       "charCount": 15
     },
     {
@@ -361,80 +361,80 @@
     },
     {
       "id": "s4_size",
-      "text": "おおきいサイズはありますか？",
+      "text": "大きいサイズはありますか？",
       "voice": "traveler",
       "sceneId": "s4",
       "kind": "line",
       "audioUrl": "audio/s4_size.mp3",
       "slowUrl": "audio/s4_size_slow.mp3",
-      "sourceHash": "68efba118d7e425d18e1312ee33659b9dcff1cb39c39351173ce26c5befc32d0",
-      "charCount": 14
+      "sourceHash": "cb2b77a3b44e5807888113a0db13061f7088cf34f7932b45057c8b30a8910289",
+      "charCount": 13
     },
     {
       "id": "s4_iro",
-      "text": "ほかのいろはありますか？",
+      "text": "他の色はありますか？",
       "voice": "traveler",
       "sceneId": "s4",
       "kind": "line",
       "audioUrl": "audio/s4_iro.mp3",
       "slowUrl": "audio/s4_iro_slow.mp3",
-      "sourceHash": "31802fe592779629fa2f0e297347fd75b65b353d44d4cc15c8d5f3a437d55e8c",
-      "charCount": 12
+      "sourceHash": "222b466ec9c67bb03dab9f07d9837b3014a172923e5152af122bffb234c18215",
+      "charCount": 10
     },
     {
       "id": "s4_shichaku",
-      "text": "しちゃくしてもいいですか？",
+      "text": "試着してもいいですか？",
       "voice": "traveler",
       "sceneId": "s4",
       "kind": "line",
       "audioUrl": "audio/s4_shichaku.mp3",
       "slowUrl": "audio/s4_shichaku_slow.mp3",
-      "sourceHash": "408587cdd66e738056817845dd47ba7956aa3660f508c245f2b54e6898e0202c",
-      "charCount": 13
+      "sourceHash": "269aeb5c8eb30d4630f4caf38a786efd5380dcc6721b2debf07a0ffd78dccc36",
+      "charCount": 11
     },
     {
       "id": "s4_kore_kaimasu",
-      "text": "これをかいます。",
+      "text": "これを買います。",
       "voice": "traveler",
       "sceneId": "s4",
       "kind": "line",
       "audioUrl": "audio/s4_kore_kaimasu.mp3",
       "slowUrl": "audio/s4_kore_kaimasu_slow.mp3",
-      "sourceHash": "31ee97ed996825d701b9c0c89668d095694e390031014f10f0920ed94a34f4bf",
+      "sourceHash": "4793090301452041d48e7ce0f3f202326faf9bc0e0064e3a9c56ed333630900b",
       "charCount": 8
     },
     {
       "id": "s4_menzei",
-      "text": "めんぜいになりますか？",
+      "text": "免税になりますか？",
       "voice": "traveler",
       "sceneId": "s4",
       "kind": "line",
       "audioUrl": "audio/s4_menzei.mp3",
       "slowUrl": "audio/s4_menzei_slow.mp3",
-      "sourceHash": "863f8cd5133fa77593981e81d50f3726a3376af3fe2ada2437aea5d608bc57bb",
-      "charCount": 11
+      "sourceHash": "3d4c7b5fdcd6236e4e8dd8e4ca7600dce57be3ba5e08604523a6c0a0a3bc5d78",
+      "charCount": 9
     },
     {
       "id": "s4_nyuujou",
-      "text": "おとなにまいおねがいします。",
+      "text": "大人にまいと子供にまいお願いします。",
       "voice": "traveler",
       "sceneId": "s4",
       "kind": "line",
       "audioUrl": "audio/s4_nyuujou.mp3",
       "slowUrl": "audio/s4_nyuujou_slow.mp3",
-      "sourceHash": "fb28d4b2481629ee52ce61fd296dd9832e3e2b40ea2acf4ae57b8d83f831e366",
-      "charCount": 14
+      "sourceHash": "0c6cb6ca190094745cdf072a346878dcd2ba86cbdeaa0884e7296e8eca200414",
+      "charCount": 18
     },
     {
       "id": "s4_shashin",
-      "text": "しゃしんをとってもいいですか？",
+      "text": "写真を撮ってもいいですか？",
       "voice": "traveler",
       "sceneId": "s4",
       "kind": "line",
       "audioUrl": "audio/s4_shashin.mp3",
       "slowUrl": "audio/s4_shashin_slow.mp3",
-      "sourceHash": "21e076cd6a2724781a3c8847db36da51822ad17c8081c4b80938c0a48e9a2252",
-      "charCount": 15
+      "sourceHash": "b43c1d7ba30b4bfab26822506162dce1aed2cdff11e00cc7f7a90df62134b64f",
+      "charCount": 13
     },
     {
       "id": "s4_nanji_made",
@@ -449,58 +449,58 @@
     },
     {
       "id": "s5_check_in",
-      "text": "すみません、チェックインをおねがいします。",
+      "text": "すみません、チェックインをお願いします。",
       "voice": "traveler",
       "sceneId": "s5",
       "kind": "line",
       "audioUrl": "audio/s5_check_in.mp3",
       "slowUrl": "audio/s5_check_in_slow.mp3",
-      "sourceHash": "ac357d6f48eb193da3a64be94db6e04c588012dcbff3935bbfd921aa8a5a182a",
-      "charCount": 21
+      "sourceHash": "e9b0be43e28d61bfd893f400f278e22670e939df917e0c17363958bc58e13ef5",
+      "charCount": 20
     },
     {
-      "id": "s5_namae",
-      "text": "なまえはオンです。",
+      "id": "s5_booking",
+      "text": "予約の確認書です。",
       "voice": "traveler",
       "sceneId": "s5",
       "kind": "line",
-      "audioUrl": "audio/s5_namae.mp3",
-      "slowUrl": "audio/s5_namae_slow.mp3",
-      "sourceHash": "bc9e1d6a959bea897631f7d2c836fc7efde35cbf313239a491357e6200176c87",
+      "audioUrl": "audio/s5_booking.mp3",
+      "slowUrl": "audio/s5_booking_slow.mp3",
+      "sourceHash": "3f23ac3ba6ff4f8030d0525ff911d0b53a9930e05464ea0e719946ed6dda0bad",
       "charCount": 9
     },
     {
       "id": "s5_wifi",
-      "text": "ワイファイのパスワードはなんですか？",
+      "text": "ワイファイのパスワードは何ですか？",
       "voice": "traveler",
       "sceneId": "s5",
       "kind": "line",
       "audioUrl": "audio/s5_wifi.mp3",
       "slowUrl": "audio/s5_wifi_slow.mp3",
-      "sourceHash": "d801fc43a98de9e6fd8051e267d90f5baaf0761e4762745bd6cea2f9be552180",
-      "charCount": 18
+      "sourceHash": "be03d70ee4078e4c9221ed7a188ed0d74b06ae6fcdf8c76301d1cd4b799563da",
+      "charCount": 17
     },
     {
       "id": "s5_nimotsu",
-      "text": "にもつをあずかってもらえますか？",
+      "text": "荷物を預かってもらえますか？",
       "voice": "traveler",
       "sceneId": "s5",
       "kind": "line",
       "audioUrl": "audio/s5_nimotsu.mp3",
       "slowUrl": "audio/s5_nimotsu_slow.mp3",
-      "sourceHash": "618f058d005cef0e06e14879bd42350631b1253d9c53a45658e6001e4d8d3936",
-      "charCount": 16
+      "sourceHash": "d9973cc97db22a7b51b7525f8d1690e17ce67a9f5eff2b49ffc116af12bdcb5e",
+      "charCount": 14
     },
     {
-      "id": "s5_onsen",
-      "text": "おんせんはなんじまでですか？",
+      "id": "s5_takkyubin",
+      "text": "荷物を京都のホテルに送れますか？",
       "voice": "traveler",
       "sceneId": "s5",
       "kind": "line",
-      "audioUrl": "audio/s5_onsen.mp3",
-      "slowUrl": "audio/s5_onsen_slow.mp3",
-      "sourceHash": "d52a5aefd15f3f07455c5200e55b59826edefa542937e1edecd08efd9c0dcf71",
-      "charCount": 14
+      "audioUrl": "audio/s5_takkyubin.mp3",
+      "slowUrl": "audio/s5_takkyubin_slow.mp3",
+      "sourceHash": "7d09d865e1ee0d7c93357e100d3a1e5ba3ff76d593a4182a0cfdcdd7e360bdf0",
+      "charCount": 16
     },
     {
       "id": "s5_elevator",
@@ -515,91 +515,91 @@
     },
     {
       "id": "s5_taxi",
-      "text": "タクシーをよんでもらえますか？",
+      "text": "タクシーを呼んでもらえますか？",
       "voice": "traveler",
       "sceneId": "s5",
       "kind": "line",
       "audioUrl": "audio/s5_taxi.mp3",
       "slowUrl": "audio/s5_taxi_slow.mp3",
-      "sourceHash": "c7cc7e6a9d47ead1d5f7e31a09b67a1859a6391a5ebf80c5d23bf8a8cbc54772",
+      "sourceHash": "5e144b02e3e6d26d8b7b9a65177877b8b80190be2d52bc1c87cd8eed19c22616",
       "charCount": 15
     },
     {
       "id": "s5_yakkyoku",
-      "text": "ちかくにやっきょくはありますか？",
+      "text": "近くに薬局はありますか？",
       "voice": "traveler",
       "sceneId": "s5",
       "kind": "line",
       "audioUrl": "audio/s5_yakkyoku.mp3",
       "slowUrl": "audio/s5_yakkyoku_slow.mp3",
-      "sourceHash": "ddf6a592d84184d5200226b00dc10aa7b285a45c5100631fa8f3fe5561024f9f",
-      "charCount": 16
+      "sourceHash": "0961774be9484d544b6a0413443378d8041ba5bfe511e4dc075c5b6c800c8e0a",
+      "charCount": 12
     },
     {
       "id": "s5_zutsuu",
-      "text": "ずつうのくすりはありますか？",
+      "text": "頭痛の薬はありますか？",
       "voice": "traveler",
       "sceneId": "s5",
       "kind": "line",
       "audioUrl": "audio/s5_zutsuu.mp3",
       "slowUrl": "audio/s5_zutsuu_slow.mp3",
-      "sourceHash": "509e3ef28c589b38bb9d4ba0da33d0aa2d21b2a56e90ac21cdc1f6b4d3c034a1",
-      "charCount": 14
+      "sourceHash": "b89b4b63b46ac546210e65157227127b6ac47a20891b86437d208795ba3585db",
+      "charCount": 11
     },
     {
       "id": "s5_check_out",
-      "text": "チェックアウトをおねがいします。",
+      "text": "チェックアウトをお願いします。",
       "voice": "traveler",
       "sceneId": "s5",
       "kind": "line",
       "audioUrl": "audio/s5_check_out.mp3",
       "slowUrl": "audio/s5_check_out_slow.mp3",
-      "sourceHash": "7286f237702f7bbafd10d53519d55fe01e819071f7d0e12c8a968b599e289eda",
-      "charCount": 16
+      "sourceHash": "975c2358c600c45ca30d5075d5fba9be7b57544e5ac57ff6f5171f10d96b903d",
+      "charCount": 15
     },
     {
       "id": "s6_sumimasen",
-      "text": "すみません、ちょっときいてもいいですか？",
+      "text": "すみません、ちょっと聞いてもいいですか？",
       "voice": "traveler",
       "sceneId": "s6",
       "kind": "line",
       "audioUrl": "audio/s6_sumimasen.mp3",
       "slowUrl": "audio/s6_sumimasen_slow.mp3",
-      "sourceHash": "2fe4a397886424410b28d86c7abe549525cc2ec8e6c37638eaa048de1334c207",
+      "sourceHash": "563e3fcd543ad628614738cbabce51aeb97a8cb3df181054049d26a8704788ad",
       "charCount": 20
     },
     {
       "id": "s6_eigo",
-      "text": "えいごははなせますか？",
+      "text": "英語は話せますか？",
       "voice": "traveler",
       "sceneId": "s6",
       "kind": "line",
       "audioUrl": "audio/s6_eigo.mp3",
       "slowUrl": "audio/s6_eigo_slow.mp3",
-      "sourceHash": "cbebed160b7b588523b8152b8e0d42ace6fcef2bca4fd0ea3119668f1fc8a1f7",
-      "charCount": 11
+      "sourceHash": "237141c93f8e295edbe0ee7c7ee552a5c634a6bfa29e92e9e069e7f8e4d5a1b6",
+      "charCount": 9
     },
     {
       "id": "s6_yukkuri",
-      "text": "ゆっくりおねがいします。",
+      "text": "ゆっくりお願いします。",
       "voice": "traveler",
       "sceneId": "s6",
       "kind": "line",
       "audioUrl": "audio/s6_yukkuri.mp3",
       "slowUrl": "audio/s6_yukkuri_slow.mp3",
-      "sourceHash": "eaa8b49490c2c964f5b7fd985aa235830c506133ea93e0bcc8ee7dfa309d042b",
-      "charCount": 12
+      "sourceHash": "c88d5ed96f7594f2bf7d27f4e86bf5fb5f7c160e782b87f33cd90b1f5079dcfb",
+      "charCount": 11
     },
     {
       "id": "s6_mou_ichido",
-      "text": "もういちどおねがいします。",
+      "text": "もう一度お願いします。",
       "voice": "traveler",
       "sceneId": "s6",
       "kind": "line",
       "audioUrl": "audio/s6_mou_ichido.mp3",
       "slowUrl": "audio/s6_mou_ichido_slow.mp3",
-      "sourceHash": "44a9fd0e668b25d4d584240b4dce07ed5c65a0642e0f6b8ff53df4a6bef047f1",
-      "charCount": 13
+      "sourceHash": "0f5e19018a57dca8327a6f661d53ac8d75446398e43cd747fb0a73b63d047771",
+      "charCount": 11
     },
     {
       "id": "s6_wakarimasen",
@@ -614,36 +614,36 @@
     },
     {
       "id": "s6_sukoshi",
-      "text": "にほんごがすこしわかります。",
+      "text": "日本語が少しわかります。",
       "voice": "traveler",
       "sceneId": "s6",
       "kind": "line",
       "audioUrl": "audio/s6_sukoshi.mp3",
       "slowUrl": "audio/s6_sukoshi_slow.mp3",
-      "sourceHash": "5c82c2712e7bc76e19bef2b2b9128fcdfcf171571e59990f70a9d14d8b203ddb",
-      "charCount": 14
+      "sourceHash": "c1667be2414f6d894f63126989418af9324bb101f57b8723c40ec3209fa0bdc7",
+      "charCount": 12
     },
     {
       "id": "s6_isshuukan",
-      "text": "いっしゅうかんのりょこうです。",
+      "text": "いっしゅうかんの旅行です。",
       "voice": "traveler",
       "sceneId": "s6",
       "kind": "line",
       "audioUrl": "audio/s6_isshuukan.mp3",
       "slowUrl": "audio/s6_isshuukan_slow.mp3",
-      "sourceHash": "a3d5ebea94ca22f87985805960e28b17d517126b06ae6146a29ed7b5685a4176",
-      "charCount": 15
+      "sourceHash": "0bbfd4cedd7e35abd1a38ed101baad5fc4bad3bd4584466fb3b22b726e31f11e",
+      "charCount": 13
     },
     {
       "id": "s6_hajimete",
-      "text": "にほんははじめてです。",
+      "text": "日本は初めてです。",
       "voice": "traveler",
       "sceneId": "s6",
       "kind": "line",
       "audioUrl": "audio/s6_hajimete.mp3",
       "slowUrl": "audio/s6_hajimete_slow.mp3",
-      "sourceHash": "8f2e0521db1d93125f37c58d6d21ac82677c67e20b8af5b828d00376c8767fbe",
-      "charCount": 11
+      "sourceHash": "a27a5c7a38446979d0ac8b7a882306bddd0e73c5f0a9430292d44f36555f3e65",
+      "charCount": 9
     },
     {
       "id": "s6_kirei",
@@ -658,58 +658,58 @@
     },
     {
       "id": "s6_sayonara",
-      "text": "またきます。ありがとうございました。",
+      "text": "また来ます。ありがとうございました。",
       "voice": "traveler",
       "sceneId": "s6",
       "kind": "line",
       "audioUrl": "audio/s6_sayonara.mp3",
       "slowUrl": "audio/s6_sayonara_slow.mp3",
-      "sourceHash": "62d3ec11f56bc74918fc7dc2f7c7ba3a37380a6665582a71df1f6e6e05e6add0",
+      "sourceHash": "603ef16817288cb86b1052020ffcbe5fc4c7506f9b33d3277070e42c1cf850b3",
       "charCount": 18
     },
     {
       "id": "r1_atamemasu",
-      "text": "おべんとう、あたためますか？",
+      "text": "お弁当、温めますか？",
       "voice": "local",
       "sceneId": "s1",
       "kind": "reply",
       "audioUrl": "audio/r1_atamemasu.mp3",
       "slowUrl": "audio/r1_atamemasu_slow.mp3",
-      "sourceHash": "ada608ba75fee6d338b8cb749f2e9fef4b11f0ce89f621920eea91f324bd8e0c",
-      "charCount": 14
+      "sourceHash": "f8c2549668e9b4c0a1896c23703946742a499b4c32d6ef8265808675bfad39d8",
+      "charCount": 10
     },
     {
       "id": "r1_fukuro",
-      "text": "レジぶくろはごりようですか？",
+      "text": "レジ袋はご利用ですか？",
       "voice": "local",
       "sceneId": "s1",
       "kind": "reply",
       "audioUrl": "audio/r1_fukuro.mp3",
       "slowUrl": "audio/r1_fukuro_slow.mp3",
-      "sourceHash": "5438a89181f36d9ccaea379f926cefb310615bb1ee931a1dfbd6b7409016113b",
-      "charCount": 14
+      "sourceHash": "b7a41859fcb27f6c458e19380dcd27d7abb833c87361564d406197de551a6ccd",
+      "charCount": 11
     },
     {
       "id": "r1_tennai",
-      "text": "てんないでおめしあがりですか？",
+      "text": "店内でお召し上がりですか？",
       "voice": "local",
       "sceneId": "s1",
       "kind": "reply",
       "audioUrl": "audio/r1_tennai.mp3",
       "slowUrl": "audio/r1_tennai_slow.mp3",
-      "sourceHash": "87632cdc16d9308f9bb1bc42ce9ddd6d033d0b5bb1e09a9e308b71a43d69942e",
-      "charCount": 15
+      "sourceHash": "5ef68c26196767d23164b38caf92b5e3a28bde74dc451a98274e961fb95dd2a0",
+      "charCount": 13
     },
     {
       "id": "r1_reji_shiharai",
-      "text": "おしはらいはいかがなさいますか？",
+      "text": "お支払いはいかがなさいますか？",
       "voice": "local",
       "sceneId": "s1",
       "kind": "reply",
       "audioUrl": "audio/r1_reji_shiharai.mp3",
       "slowUrl": "audio/r1_reji_shiharai_slow.mp3",
-      "sourceHash": "3140b02cfa8be9fc20dd6a2a3c4998bd9befaac7b661b83ca274c040fdb253b6",
-      "charCount": 16
+      "sourceHash": "e733eef0bf5ef6e2afc87d0d506aa058e4114c7d93f5b38735de9742cbe6aaf5",
+      "charCount": 15
     },
     {
       "id": "r2_nansama",
@@ -724,113 +724,113 @@
     },
     {
       "id": "r2_chuumon",
-      "text": "ごちゅうもんはおきまりですか？",
+      "text": "ご注文はお決まりですか？",
       "voice": "local",
       "sceneId": "s2",
       "kind": "reply",
       "audioUrl": "audio/r2_chuumon.mp3",
       "slowUrl": "audio/r2_chuumon_slow.mp3",
-      "sourceHash": "af370ce4ef43f17d6d85545efe19526ecacee589589ed8ee964684ce4c1afaff",
-      "charCount": 15
+      "sourceHash": "8e0698c03fd62a6118d881c7d8a4702bc8d00cd2e7ac5d1089c75dc275548240",
+      "charCount": 12
     },
     {
       "id": "r2_nomimono",
-      "text": "おのみものはおきまりですか？",
+      "text": "お飲み物はお決まりですか？",
       "voice": "local",
       "sceneId": "s2",
       "kind": "reply",
       "audioUrl": "audio/r2_nomimono.mp3",
       "slowUrl": "audio/r2_nomimono_slow.mp3",
-      "sourceHash": "b462bf379c04976bff04b5c32e4941ef6e6328acf0b7516a965ed9211fe799cc",
-      "charCount": 14
+      "sourceHash": "aef732a021d751f9e9434bd15498c9efcd1f08607295552da7d4a1252de199bb",
+      "charCount": 13
     },
     {
       "id": "r2_osusume",
-      "text": "ほんじつのみそラーメンがおすすめです。",
+      "text": "ほんじつの味噌ラーメンがおすすめです。",
       "voice": "local",
       "sceneId": "s2",
       "kind": "reply",
       "audioUrl": "audio/r2_osusume.mp3",
       "slowUrl": "audio/r2_osusume_slow.mp3",
-      "sourceHash": "460acf23da79684f5b94c2c8caa69ea7a5739b35c21990f5bebf30e2a8ddec00",
+      "sourceHash": "a260c1caf7c869d06999ddeeebd90001a4b69dfefce9f3fe00598480e8553322",
       "charCount": 19
     },
     {
       "id": "r3_sanbansen",
-      "text": "さんばんせんからでますよ。",
+      "text": "さんばんせんから出ますよ。",
       "voice": "local",
       "sceneId": "s3",
       "kind": "reply",
       "audioUrl": "audio/r3_sanbansen.mp3",
       "slowUrl": "audio/r3_sanbansen_slow.mp3",
-      "sourceHash": "5f1b07006ddbd03089893430e0ae43dca3a3aa17b72ca542c0262175e2215444",
+      "sourceHash": "9fdab0e0fb287f2d329d8db40cce6a263f75193aa97eae7afff0cb7154314ba8",
       "charCount": 13
     },
     {
       "id": "r3_gofun",
-      "text": "あるいてごふんくらいです。",
+      "text": "歩いてごふんくらいです。",
       "voice": "local",
       "sceneId": "s3",
       "kind": "reply",
       "audioUrl": "audio/r3_gofun.mp3",
       "slowUrl": "audio/r3_gofun_slow.mp3",
-      "sourceHash": "6c7b7740500f8e9f366e73bfc4588dcb2b2e6dc503c0d31117c8fe157750ad21",
-      "charCount": 13
+      "sourceHash": "8469a38192ffc5cdf55159b1a1f224c2b34b8f9e747361ed489d1f3aac06b893",
+      "charCount": 12
     },
     {
       "id": "r3_migi",
-      "text": "まっすぐいって、みぎです。",
+      "text": "まっすぐ行って、右です。",
       "voice": "local",
       "sceneId": "s3",
       "kind": "reply",
       "audioUrl": "audio/r3_migi.mp3",
       "slowUrl": "audio/r3_migi_slow.mp3",
-      "sourceHash": "a5d9cb3b565ffd185d1da060d5ec8ce8a47ea775d8556e6d8cf646b8c9accc4b",
-      "charCount": 13
+      "sourceHash": "7380de872dc9d51e7be9bf0d66525db46eec8cd162126b4f1e274d5040d7737d",
+      "charCount": 12
     },
     {
       "id": "r3_tsugi_eki",
-      "text": "つぎのえきでおりてください。",
+      "text": "次の駅で降りてください。",
       "voice": "local",
       "sceneId": "s3",
       "kind": "reply",
       "audioUrl": "audio/r3_tsugi_eki.mp3",
       "slowUrl": "audio/r3_tsugi_eki_slow.mp3",
-      "sourceHash": "e75ecea525a0e27ab6c2224e2de7ab3653c9598e9b2dcad659f0a320b1147221",
-      "charCount": 14
+      "sourceHash": "a8d536887e155fdaeec037b3b76f4bc04440fb80412cc736da8bc975d54c624b",
+      "charCount": 12
     },
     {
       "id": "r4_tetsudai",
-      "text": "なにかおさがしですか？",
+      "text": "何かお探しですか？",
       "voice": "local",
       "sceneId": "s4",
       "kind": "reply",
       "audioUrl": "audio/r4_tetsudai.mp3",
       "slowUrl": "audio/r4_tetsudai_slow.mp3",
-      "sourceHash": "4380a25da03c5dfcded975c0cdae87247b191a91783e8f653ff5d8e825cc0cd3",
-      "charCount": 11
+      "sourceHash": "500aeaa0d326dd1a2f8b2bd589645d885f87d564dba5761598bb3a9597f9211b",
+      "charCount": 9
     },
     {
       "id": "r4_size_ok",
-      "text": "すこしおまちください、もってきます。",
+      "text": "少しお待ちください、持ってきます。",
       "voice": "local",
       "sceneId": "s4",
       "kind": "reply",
       "audioUrl": "audio/r4_size_ok.mp3",
       "slowUrl": "audio/r4_size_ok_slow.mp3",
-      "sourceHash": "5efd9a6ee8c5213f84ccf0aca0c64a5f6cf26abaf91e568dbfd55dd26a9e23a1",
-      "charCount": 18
+      "sourceHash": "deaa20f6aad2c58728ef85f18a5ef1634ba0051e43937a4728099127ad717250",
+      "charCount": 17
     },
     {
       "id": "r4_kaado_ok",
-      "text": "タッチけっさいもつかえます。",
+      "text": "タッチ決済も使えます。",
       "voice": "local",
       "sceneId": "s4",
       "kind": "reply",
       "audioUrl": "audio/r4_kaado_ok.mp3",
       "slowUrl": "audio/r4_kaado_ok_slow.mp3",
-      "sourceHash": "35eb6bac947cc6a5e5d76f3a983ff8bfbdfa1ad0d9e2e234c55db22710223190",
-      "charCount": 14
+      "sourceHash": "deb60599dff1ab4a2171b5b3b7d2186f4ef6ac477e9a1dbc087d6025c827b08f",
+      "charCount": 11
     },
     {
       "id": "r4_goji_made",
@@ -845,13 +845,13 @@
     },
     {
       "id": "r5_passport",
-      "text": "パスポートをみせていただけますか？",
+      "text": "パスポートを見せていただけますか？",
       "voice": "local",
       "sceneId": "s5",
       "kind": "reply",
       "audioUrl": "audio/r5_passport.mp3",
       "slowUrl": "audio/r5_passport_slow.mp3",
-      "sourceHash": "d56c67105628cf8ee61f00f3c26af5716eaa2134bc82b855e3e158e7d3a7b9e0",
+      "sourceHash": "b7b4625149bf7b783798af9a00c01e76dcddde0cb1045f3c61fa9ac7d7386742",
       "charCount": 17
     },
     {
@@ -867,69 +867,69 @@
     },
     {
       "id": "r5_rokkai",
-      "text": "おへやはろっかいです。",
+      "text": "お部屋はろっかいです。",
       "voice": "local",
       "sceneId": "s5",
       "kind": "reply",
       "audioUrl": "audio/r5_rokkai.mp3",
       "slowUrl": "audio/r5_rokkai_slow.mp3",
-      "sourceHash": "c8a26e338e45b9f9e6e06f4aa5c5fe4a6778dce3e2030338f38d9cd655707f37",
+      "sourceHash": "f5fe6f2990dad1a770e7f3b766dc3f7dfa4b5a541d74ae16c02170b3f335608c",
       "charCount": 11
     },
     {
       "id": "r5_wifi_pass",
-      "text": "パスワードはかみにかいてあります。",
+      "text": "パスワードは紙に書いてあります。",
       "voice": "local",
       "sceneId": "s5",
       "kind": "reply",
       "audioUrl": "audio/r5_wifi_pass.mp3",
       "slowUrl": "audio/r5_wifi_pass_slow.mp3",
-      "sourceHash": "a0553dad6be829707633accc34a8d338abb57628e9957d5eee78a8f4e323b346",
-      "charCount": 17
+      "sourceHash": "a9dd3ad77ff7729fec291f6266b085b67d2d0bfbb5dc85ca38fa254fd6d9f30f",
+      "charCount": 16
     },
     {
       "id": "r6_ii_yo",
-      "text": "だいじょうぶですよ、ゆっくりどうぞ。",
+      "text": "大丈夫ですよ、ゆっくりどうぞ。",
       "voice": "local",
       "sceneId": "s6",
       "kind": "reply",
       "audioUrl": "audio/r6_ii_yo.mp3",
       "slowUrl": "audio/r6_ii_yo_slow.mp3",
-      "sourceHash": "2b85b2e8f11c32aef8981c71cca69d9ea2b38c0f49fb65c3bf991221c61cd944",
-      "charCount": 18
+      "sourceHash": "cc7bc8d2edf29379336e0f384a9e4a0f2bb864c10068c7cdf95408cac392ddbe",
+      "charCount": 15
     },
     {
       "id": "r6_doko_kara",
-      "text": "どちらからこられましたか？",
+      "text": "どちらから来られましたか？",
       "voice": "local",
       "sceneId": "s6",
       "kind": "reply",
       "audioUrl": "audio/r6_doko_kara.mp3",
       "slowUrl": "audio/r6_doko_kara_slow.mp3",
-      "sourceHash": "e3e0b78e859e61f72565f17a12df6fe8416890142a8da5e3e60086f070a5ccba",
+      "sourceHash": "e3bdba1ba5e940d819ab9862eb920243fcaf362cecc30729a5d45dfbf48f4d17",
       "charCount": 13
     },
     {
       "id": "r6_hajimete_q",
-      "text": "にほんははじめてですか？",
+      "text": "日本は初めてですか？",
       "voice": "local",
       "sceneId": "s6",
       "kind": "reply",
       "audioUrl": "audio/r6_hajimete_q.mp3",
       "slowUrl": "audio/r6_hajimete_q_slow.mp3",
-      "sourceHash": "2c2515f6206e9900c1244ea800ec3cf4e3522e152cc4963d00ddfbcbfc0d2589",
-      "charCount": 12
+      "sourceHash": "1d6cb21dabd8551d1e7819e32e8b1a57195569cd5b42f6941fdd92a675ebd70a",
+      "charCount": 10
     },
     {
       "id": "r6_tanoshinde",
-      "text": "よいたびをたのしんでください！",
+      "text": "よいたびを楽しんでください！",
       "voice": "local",
       "sceneId": "s6",
       "kind": "reply",
       "audioUrl": "audio/r6_tanoshinde.mp3",
       "slowUrl": "audio/r6_tanoshinde_slow.mp3",
-      "sourceHash": "7484a527b453b9cc2bcb68016642b461f405a1d645075ca6726393661ec26259",
-      "charCount": 15
+      "sourceHash": "c494cbdef349472eaa391fa4cff400da8693b97926b4e00a8aafdc462be2298d",
+      "charCount": 14
     },
     {
       "id": "cr_hai",
@@ -955,36 +955,36 @@
     },
     {
       "id": "cr_sushi",
-      "text": "すし",
+      "text": "寿司",
       "voice": "local",
       "sceneId": "crib",
       "kind": "crib",
       "audioUrl": "audio/cr_sushi.mp3",
       "slowUrl": "audio/cr_sushi_slow.mp3",
-      "sourceHash": "06ccc077a2bb64649fb01702ff1b4310a6f10afbf55ecfbb4f68d8eec39555a1",
+      "sourceHash": "547f86aabd51571956667b19c1f37f5bad1b2d7d9ca0c5912283449d9b9ec194",
       "charCount": 2
     },
     {
       "id": "cr_eki",
-      "text": "えき",
+      "text": "駅",
       "voice": "local",
       "sceneId": "crib",
       "kind": "crib",
       "audioUrl": "audio/cr_eki.mp3",
       "slowUrl": "audio/cr_eki_slow.mp3",
-      "sourceHash": "82b5c4af2c7d0a9ea6617b46e68ed46f08b4da1bc1d83b0d070b7ba6e7803cd7",
-      "charCount": 2
+      "sourceHash": "2d7ff6750c867887a4175c4e1f4931c9c0405b2b3dbab68040b53f98f027a9b8",
+      "charCount": 1
     },
     {
       "id": "cr_ocha",
-      "text": "おちゃ",
+      "text": "お茶",
       "voice": "traveler",
       "sceneId": "crib",
       "kind": "crib",
       "audioUrl": "audio/cr_ocha.mp3",
       "slowUrl": "audio/cr_ocha_slow.mp3",
-      "sourceHash": "9bfff4344a24872f35dcc9c8be5225532523b98e6946e6a999e6c0fe580b132b",
-      "charCount": 3
+      "sourceHash": "2f2e0c7b1dc66ecce63d0e1d0a5928810f72931e0434186f7bf422df946f3b82",
+      "charCount": 2
     },
     {
       "id": "cr_arigatou",
@@ -999,14 +999,14 @@
     },
     {
       "id": "cr_toukyou",
-      "text": "とうきょう",
+      "text": "東京",
       "voice": "local",
       "sceneId": "crib",
       "kind": "crib",
       "audioUrl": "audio/cr_toukyou.mp3",
       "slowUrl": "audio/cr_toukyou_slow.mp3",
-      "sourceHash": "e56637cfbd5da85e0a9e10daf1b5f29eb1eca87d2b196c8f100dc5072c2dedb2",
-      "charCount": 5
+      "sourceHash": "e668ab6c9db7b7fea07f8faa3abbe484fd672761b480751e0db7db2a9433d991",
+      "charCount": 2
     },
     {
       "id": "cr_ramen",
@@ -1032,25 +1032,25 @@
     },
     {
       "id": "cr_kippu",
-      "text": "きっぷ",
+      "text": "切符",
       "voice": "traveler",
       "sceneId": "crib",
       "kind": "crib",
       "audioUrl": "audio/cr_kippu.mp3",
       "slowUrl": "audio/cr_kippu_slow.mp3",
-      "sourceHash": "74c1238bcaf48365c4b41bb1dd267525d55bdc11243a95efbe970579f3354186",
-      "charCount": 3
+      "sourceHash": "240ddf7a92d94b18864d0f057f63906199d68d50ef7ad3342668d803d9fa03c8",
+      "charCount": 2
     },
     {
       "id": "cr_matcha",
-      "text": "まっちゃ",
+      "text": "抹茶",
       "voice": "traveler",
       "sceneId": "crib",
       "kind": "crib",
       "audioUrl": "audio/cr_matcha.mp3",
       "slowUrl": "audio/cr_matcha_slow.mp3",
-      "sourceHash": "c722361111a23e7794492e456c2f2613212c75da71d84931cfceaa451a3f94a4",
-      "charCount": 4
+      "sourceHash": "b28df4303ef68c177606945009e2bb91dafcfc0f24f55c80770cd247f91890a2",
+      "charCount": 2
     },
     {
       "id": "cr_chotto",
@@ -1076,14 +1076,14 @@
     },
     {
       "id": "ls_onegai",
-      "text": "おねがいします。",
+      "text": "お願いします。",
       "voice": "traveler",
       "sceneId": "crib",
       "kind": "crib",
       "audioUrl": "audio/ls_onegai.mp3",
       "slowUrl": "audio/ls_onegai_slow.mp3",
-      "sourceHash": "96f5c3bd35d1cf9cb5b1e3a14a9b4c4f54476b203f4e603c5e0707f93ce2bb50",
-      "charCount": 8
+      "sourceHash": "d72a5b07eb45d767eedd93e67e587908ef3df6de0ee57827f1154caf08e65600",
+      "charCount": 7
     },
     {
       "id": "cr_konnichiwa",
@@ -1098,14 +1098,14 @@
     },
     {
       "id": "cr_shinkansen",
-      "text": "しんかんせん",
+      "text": "新幹線",
       "voice": "local",
       "sceneId": "crib",
       "kind": "crib",
       "audioUrl": "audio/cr_shinkansen.mp3",
       "slowUrl": "audio/cr_shinkansen_slow.mp3",
-      "sourceHash": "ff3067b4724fd61ef97baf0c88e7fcf57b509f0b481600478f1e44bf0ca3939e",
-      "charCount": 6
+      "sourceHash": "5d5eaccb7d3dcfb36679d7fd4f7fcc1fac9ee22103d9e1621f30f611135c20b7",
+      "charCount": 3
     },
     {
       "id": "ls_sumimasen",
@@ -1131,25 +1131,25 @@
     },
     {
       "id": "ls_hai_onegai",
-      "text": "はい、おねがいします。",
+      "text": "はい、お願いします。",
       "voice": "traveler",
       "sceneId": "lessons",
       "kind": "lesson",
       "audioUrl": "audio/ls_hai_onegai.mp3",
       "slowUrl": "audio/ls_hai_onegai_slow.mp3",
-      "sourceHash": "db284a6614d9a2307a66ab2fc4860a8cace1af393186ae01b38cb601b3f4c5fc",
-      "charCount": 11
+      "sourceHash": "c8a426b3e4ff597cf6fde5a69889886f4ce77df7a3b81639c262599ea2ca5eca",
+      "charCount": 10
     },
     {
       "id": "ls_iie_daijoubu",
-      "text": "いいえ、だいじょうぶです。",
+      "text": "いいえ、大丈夫です。",
       "voice": "traveler",
       "sceneId": "lessons",
       "kind": "lesson",
       "audioUrl": "audio/ls_iie_daijoubu.mp3",
       "slowUrl": "audio/ls_iie_daijoubu_slow.mp3",
-      "sourceHash": "73b302abc41c2fc4620f43e3e6408e1dc65854285e9344aa9e8571d1d1923aef",
-      "charCount": 13
+      "sourceHash": "1506c7c1a315f6a22ac54d64e0b7011c6465bcbb7b95ddd2b85249b4b2746128",
+      "charCount": 10
     },
     {
       "id": "ls_koohii",
@@ -1164,24 +1164,24 @@
     },
     {
       "id": "ls_kore_onegai",
-      "text": "それをおねがいします。",
+      "text": "それをお願いします。",
       "voice": "traveler",
       "sceneId": "lessons",
       "kind": "lesson",
       "audioUrl": "audio/ls_kore_onegai.mp3",
       "slowUrl": "audio/ls_kore_onegai_slow.mp3",
-      "sourceHash": "ad629e6ef603b6a73f8a280bf7903553e55ff9f82d16be557a5ed22729c98b06",
-      "charCount": 11
+      "sourceHash": "f281a02b9f99eb8e181481ba1b66893440105d73428a34276a2e4483e889a4f6",
+      "charCount": 10
     },
     {
-      "id": "ls_futari",
-      "text": "ふたりです。",
+      "id": "ls_yonin",
+      "text": "よにんです。",
       "voice": "traveler",
       "sceneId": "lessons",
       "kind": "lesson",
-      "audioUrl": "audio/ls_futari.mp3",
-      "slowUrl": "audio/ls_futari_slow.mp3",
-      "sourceHash": "47f72706eddfaf72b0133fdae85de445541f04fbd0bc5403f7cd405be3e9c213",
+      "audioUrl": "audio/ls_yonin.mp3",
+      "slowUrl": "audio/ls_yonin_slow.mp3",
+      "sourceHash": "c13ead15a1a9a8b09f313ce6447b9c39d7316d1ce369d603d7d8713e9fe364e5",
       "charCount": 6
     },
     {
@@ -1197,36 +1197,36 @@
     },
     {
       "id": "ls_yoyaku",
-      "text": "よやくがあります。",
+      "text": "予約があります。",
       "voice": "traveler",
       "sceneId": "lessons",
       "kind": "lesson",
       "audioUrl": "audio/ls_yoyaku.mp3",
       "slowUrl": "audio/ls_yoyaku_slow.mp3",
-      "sourceHash": "bbec2a3155c6f6799c52576b50978d50677a77253a11377d0d7cffe6643bdef3",
-      "charCount": 9
+      "sourceHash": "a1583b7003840542020e1592b57178c556301a4ad913170be175de4199595c7b",
+      "charCount": 8
     },
     {
       "id": "ls_asagohan",
-      "text": "あさごはんはなんじですか？",
+      "text": "朝ごはんはなんじですか？",
       "voice": "traveler",
       "sceneId": "lessons",
       "kind": "lesson",
       "audioUrl": "audio/ls_asagohan.mp3",
       "slowUrl": "audio/ls_asagohan_slow.mp3",
-      "sourceHash": "d514f6ff6eb143ec4802557b2cca784a11522334ae6f143268913ad7a1872c87",
-      "charCount": 13
+      "sourceHash": "03205a5e02041b93b79b2757bbdaeb591e60187fce2a44f6a285d533cb322c12",
+      "charCount": 12
     },
     {
       "id": "ls_shitsurei",
-      "text": "しつれいします。",
+      "text": "失礼します。",
       "voice": "traveler",
       "sceneId": "lessons",
       "kind": "lesson",
       "audioUrl": "audio/ls_shitsurei.mp3",
       "slowUrl": "audio/ls_shitsurei_slow.mp3",
-      "sourceHash": "566b2339f7af9c0a0e4a3b3c60c017b1b4b3f69101dd7cb79534ab93b48c366e",
-      "charCount": 8
+      "sourceHash": "4ee0e78a3905c6ab1b06a6f4871e2bab2491a0ef29adf12c42c0c517b44cd8a8",
+      "charCount": 6
     }
   ]
 }

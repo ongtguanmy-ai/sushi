@@ -1,13 +1,14 @@
 # Sushi
 
-Offline-first Japanese conversation practice for a one-week holiday in Japan, modeled on `french-bread` with an Aizome Indigo, Torii Vermilion & Washi design system.
+Offline-first Japanese conversation practice for a **family of 4** (2 adults + 2 kids) on a one-week holiday in **Tokyo, Kyoto, and Osaka**, modeled on `french-bread` with an Aizome Indigo, Torii Vermilion & Washi design system.
 
-No ElevenLabs API calls are made by this repository. Native Japanese MP3 generation is handed off to Claude via the ElevenLabs MCP connector using [CLAUDE_AUDIO_HANDOFF.md](CLAUDE_AUDIO_HANDOFF.md). Until those MP3s are placed in `audio/` and synced, the app uses your browser's `ja-JP` Web Speech voice automatically.
+Studio Japanese audio is generated via **`gemini-3.8-flash-tts`** (`tools/generate_audio_gemini.py`) and converted locally with `ffmpeg` into compact 64 kbps MP3s plus `0.75x` slow variants. Claude + ElevenLabs MCP remains supported as an optional fallback via [CLAUDE_AUDIO_HANDOFF.md](CLAUDE_AUDIO_HANDOFF.md). Until studio MP3s are synced, the app uses your browser's `ja-JP` Web Speech voice automatically.
 
 ## What is inside
 - **19 beginner lessons in 3 parts:** start from zero Japanese. Every phrase is taught (listen, repeat) before it is tested (recognise, say).
-- **6 Japan holiday scenes** (60 **Your Turn** lines + 24 **local replies**): Konbini & Café, Sushi, Ramen & Izakaya, Trains, Suica & Directions, Shops, Shrines & Temples, Hotel, Ryokan & Practicals, and Polite Chat & Rescue.
-- **Your Turn (Speaking Practice):** See English + context + Japan etiquette note, say it aloud, check Japanese, romaji, and even-beat phonetic cue, play normal/slow audio, optionally record a local memory-only echo, preview the likely staff reply, and self-grade on a gentle spaced-repetition schedule (`1, 2, 4, 7` days, `5` new lines/day with a *"Learn 5 more lines"* override).
+- **6 Japan holiday scenes** (60 **Your Turn** lines + 24 **local replies**): Konbini & Café, Sushi, Ramen & Izakaya, Trains, Suica & Directions, Shops, Shrines & Temples, Hotel & Practicals (including Kyoto luggage forwarding), and Polite Chat & Rescue.
+- **Family-of-4 tailoring:** Party of 4 (`四人です`), 2 adult + 2 child tickets (`大人二枚と子供二枚`), non-alcoholic drinks (`オレンジジュース`), no wasabi, kids' sharing plates & forks, Yamato luggage forwarding to Kyoto, and generic booking confirmation.
+- **Your Turn (Speaking Practice):** See English + context + Japan etiquette note, say it aloud, check Japanese, Hepburn romaji, and even-beat phonetic cue, play normal/slow audio, optionally record a local memory-only echo, preview the likely staff reply, and self-grade on a gentle spaced-repetition schedule (`1, 2, 4, 7` days, `5` new lines/day with a *"Learn 5 more lines"* override).
 - **Catch the Reply:** Audio-first everyday follow-up questions with hidden scene badge in mixed rounds until answered, `Show Japanese` toggle, comeback tips, and anti-confusable distractors.
 - **Pocket Phrasebook:** All 84 lines and replies with live search across English, romaji (macrons optional), hiragana, katakana, and kanji, plus `You say` / `They say` filters, scene pills, and 1-tap pinning.
 - **Pronunciation Crib:** 4 quick tabs covering five pure vowels, long vowels, double consonants (`っ`), and whispered endings (`desu`/`masu`).
@@ -18,24 +19,20 @@ No ElevenLabs API calls are made by this repository. Native Japanese MP3 generat
 ```bash
 npm run serve                              # http://localhost:8125
 npm test                                   # JS unit tests
-python3 -m unittest tests.tools_test -v    # Build & audio sync tests
+python3 -m unittest tests.tools_test -v    # Build & audio sync/TTS tests
 python3 tests/e2e_smoke.py                 # Playwright E2E at / and /sushi/
 python3 tools/build.py                     # Validate hygiene and rebuild sw.js
 ```
 
-## Generating native Japanese audio in Claude (ElevenLabs MCP)
-See [CLAUDE_AUDIO_HANDOFF.md](CLAUDE_AUDIO_HANDOFF.md) for copy-paste instructions. Once MP3s are placed in `audio/`:
+## Generating native Japanese audio (Gemini 3.8 Flash TTS)
+Set `GEMINI_API_KEY` in your environment (or `~/.env`), then audition 2 clips before running the full batch:
 ```bash
-python3 tools/audio_sync.py --sync
+python3 tools/generate_audio_gemini.py --list-voices
+python3 tools/generate_audio_gemini.py --audition --traveler-voice Iapetus --local-voice Sulafat
+python3 tools/generate_audio_gemini.py --all --traveler-voice Iapetus --local-voice Sulafat
 python3 tools/audio_sync.py --status
 npm test
 ```
 
-If `ffmpeg` is installed, `--sync` generates `audio/<id>_slow.mp3` (`atempo=0.75`, `libmp3lame`, `64k`, `44100 Hz`) locally at zero credit cost. Otherwise `--sync` emits `slowUrl: null` and the browser plays pitch-preserved `0.75x`.
-
-## Optional native-speaker spot-check list
-- `s1_fukuro_iranai` (*袋はいりません。*): confirm natural casual-polite tone at konbini registers (or *大丈夫です* alternative).
-- `s2_gochisousama` (*ごちそうさまでした。*): verify relaxed ending pace on *shita*.
-- `s5_namae` (*名前はオンです。*): placeholder surname (`Ong`) can be swapped for any traveller surname.
-- `cr_obasan` (*おばさん、おばあさん*): confirm clear vowel-length distinction between short `ba` and double-beat `baa` in the chosen ElevenLabs voice.
-- `r2_chuumon` / `r2_nomimono`: verify brisk, warm izakaya server delivery.
+## Optional fallback: Claude ElevenLabs MCP
+See [CLAUDE_AUDIO_HANDOFF.md](CLAUDE_AUDIO_HANDOFF.md) for the 2-clip audition gate, natural Kanji+Kana TTS guidance, and local `ffmpeg` sync steps.

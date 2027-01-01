@@ -1,7 +1,7 @@
 {
   "version": 1,
   "locale": "ja-JP",
-  "modelId": "eleven_multilingual_v2",
+  "modelId": "gemini-3.8-flash-tts",
   "outputFormat": "mp3_44100_64",
   "voices": {},
   "generatedAt": null,
