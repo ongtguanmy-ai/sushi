@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="color-scheme" content="light dark" />
+  <script>
+    try {
+      var t = localStorage.getItem('ssh1-theme');
+      if (t === 'light' || t === 'dark') {
+        document.querySelector('meta[name="color-scheme"]').content = t;
+        document.documentElement.setAttribute('data-theme', t);
+      }
+    } catch (_e) {}
+  </script>
+  <meta name="theme-color" content="#F9F8F4" />
+  <meta name="description" content="Audio status, offline download, microphone test, and progress backup for Sushi." />
+  <title>Audio, Progress &amp; Backup | Sushi</title>
+  <link rel="manifest" href="manifest.webmanifest" />
+  <link rel="apple-touch-icon" href="icons/icon-180.png" />
+  <link rel="icon" type="image/png" href="icons/icon-192.png" />
+  <link rel="stylesheet" href="style.css" />
+  <script src="js/theme.js" defer></script>
+</head>
+<body>
+  <a href="#main-title" class="skip-link visually-hidden">Skip to main content</a>
+  <div class="noren-bar" aria-hidden="true"></div>
+  <header class="site-header">
+    <div class="header-inner">
+      <a class="brand-link" href="index.html#/">
+        <img src="icons/icon-192.png" alt="" width="32" height="32" />
+        <span class="brand-name">Sushi</span>
+      </a>
+      <nav class="header-nav" aria-label="Primary">
+        <a class="nav-link" href="index.html#/pocket">Pocket</a>
+        <a class="nav-link" href="index.html#/crib">Crib</a>
+        <a class="nav-link" href="check.html" aria-current="page">Audio</a>
+        <span data-theme-mount></span>
+      </nav>
+    </div>
+  </header>
+
+  <main class="page-shell">
+    <div class="view-top">
+      <a class="back-link" href="index.html#/"><svg class="icon" viewBox="0 0 24 24" width="20" height="20" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M15 5l-7 7 7 7"/></svg>Back to Sushi</a>
+    </div>
+    <h1 id="main-title" tabindex="-1">Audio, progress &amp; backup</h1>
+
+    <div class="check-stack">
+      <section class="check-panel" aria-labelledby="audio-heading">
+        <h2 id="audio-heading">Offline audio &amp; voice check</h2>
+        <p id="audio-summary" class="status-line">Checking audio clips…</p>
+        <p id="voice-summary" class="small muted"></p>
+        <p id="offline-status" class="small muted"></p>
+        <progress id="download-progress" class="qa-progress" max="1" value="0" hidden></progress>
+        <div class="btn-row">
+          <button type="button" id="download-audio-btn" class="btn btn-primary" disabled>Save audio for offline Japan use</button>
+          <button type="button" id="sfx-toggle-btn" class="btn btn-quiet" aria-pressed="true">Sound effects: on</button>
+        </div>
+        <p id="download-feedback" class="feedback-msg" hidden></p>
+      </section>
+
+      <section class="check-panel" aria-labelledby="mic-heading">
+        <h2 id="mic-heading">Microphone echo test</h2>
+        <p class="small muted">Recordings stay strictly in your device memory for up to 8 seconds and are never uploaded or saved.</p>
+        <div class="btn-row">
+          <button type="button" id="mic-test-btn" class="btn btn-secondary">Test microphone echo</button>
+          <button type="button" id="mic-play-btn" class="btn btn-quiet" hidden>Play recording</button>
+        </div>
+        <p id="mic-feedback" class="small muted"></p>
+      </section>
+
+      <section class="check-panel" aria-labelledby="progress-heading">
+        <h2 id="progress-heading">Progress by scene</h2>
+        <div class="table-wrap">
+          <table>
+            <caption>Speaking lines practised or sticking, and local replies caught twice or more.</caption>
+            <thead>
+              <tr>
+                <th scope="col">Scene</th>
+                <th scope="col">Practised</th>
+                <th scope="col">Sticking</th>
+                <th scope="col">Caught</th>
+              </tr>
+            </thead>
+            <tbody id="progress-table-body"></tbody>
+          </table>
+        </div>
+      </section>
+
+      <section class="check-panel" aria-labelledby="backup-heading">
+        <h2 id="backup-heading">Backup &amp; restore</h2>
+        <div>
+          <label class="field-label" for="backup-export">Your backup code</label>
+          <textarea id="backup-export" class="text-area" readonly></textarea>
+          <div class="btn-row">
+            <button type="button" id="copy-backup-btn" class="btn btn-secondary">Copy backup code</button>
+          </div>
+        </div>
+        <div>
+          <label class="field-label" for="backup-import">Restore from backup code</label>
+          <textarea id="backup-import" class="text-area" placeholder="Paste an SSH1. backup code here"></textarea>
+          <div class="btn-row">
+            <button type="button" id="restore-backup-btn" class="btn btn-primary">Restore progress</button>
+            <button type="button" id="open-reset-btn" class="btn btn-danger-quiet">Reset all progress</button>
+          </div>
+        </div>
+        <p id="backup-feedback" class="feedback-msg" hidden></p>
+      </section>
+
+      <details class="check-panel">
+        <summary><h2>Clip QA list</h2></summary>
+        <p class="small muted">Inspect every clip and test normal or slow playback. Generate real Japanese MP3s via Claude ElevenLabs MCP using <code>CLAUDE_AUDIO_HANDOFF.md</code>.</p>
+        <div class="chip-strip" role="group" aria-label="Filter clips">
+          <button type="button" class="filter-pill" data-qa-filter="all" aria-pressed="true">All</button>
+          <button type="button" class="filter-pill" data-qa-filter="mp3" aria-pressed="false">MP3 ready</button>
+          <button type="button" class="filter-pill" data-qa-filter="speech" aria-pressed="false">Voice fallback</button>
+          <button type="button" class="filter-pill" data-qa-filter="stale" aria-pressed="false">Stale</button>
+        </div>
+        <ul id="qa-list" class="qa-list"></ul>
+      </details>
+    </div>
+  </main>
+
+  <dialog id="reset-dialog" aria-labelledby="reset-dialog-title">
+    <h1 id="reset-dialog-title" class="step-title">Reset all progress?</h1>
+    <p class="muted">This removes every saved speaking grade, reply score, lesson check, and pinned line on this device. Copy a backup code first if you want to keep it.</p>
+    <form method="dialog" class="dialog-actions">
+      <button type="submit" value="cancel" class="btn btn-secondary" autofocus>Cancel</button>
+      <button type="submit" value="reset" class="btn btn-danger">Reset progress</button>
+    </form>
+  </dialog>
+
+  <div id="live-region" class="visually-hidden" aria-live="polite" aria-atomic="true"></div>
+  <script type="module" src="js/check.js"></script>
+</body>
+</html>
