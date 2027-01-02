@@ -5,21 +5,50 @@ import {
   getAllAudioClips, getSceneById, getLineById, getReplyById,
 } from '../js/scenes.js';
 
-test('curriculum counts match spec (6 scenes, 60 lines, 24 replies, 4 crib groups, 111 clips)', () => {
+test('curriculum counts match spec (6 scenes, 60 lines, 24 replies, 6 crib groups, 111 clips)', () => {
   assert.equal(LOCALE, 'ja-JP');
   assert.equal(SCENES.length, 6);
   assert.equal(LINES.length, 60);
   assert.equal(REPLIES.length, 24);
-  assert.equal(CRIB_GROUPS.length, 4);
+  assert.equal(CRIB_GROUPS.length, 6);
   for (const s of SCENES) {
     assert.equal(LINES.filter((l) => l.sceneId === s.id).length, 10);
     assert.equal(REPLIES.filter((r) => r.sceneId === s.id).length, 4);
     assert.equal(getSceneById(s.id)?.id, s.id);
   }
   const cribExamples = CRIB_GROUPS.flatMap((g) => g.examples);
-  assert.equal(cribExamples.length, 20);
+  assert.equal(cribExamples.length, 32);
   assert.equal(STARTERS.length, 27);
   assert.equal(getAllAudioClips().length, 111);
+});
+
+test('crib examples have unique ids, match canonical clip ttsText, and include kanji signs and anime tab', () => {
+  const cribExamples = CRIB_GROUPS.flatMap((g) => g.examples);
+  assert.equal(new Set(cribExamples.map((e) => e.id)).size, cribExamples.length);
+  const clipsById = new Map(getAllAudioClips().map((c) => [c.id, c]));
+  for (const ex of cribExamples) {
+    const clip = clipsById.get(ex.clipId);
+    assert.ok(clip, `missing canonical clip ${ex.clipId} for crib example ${ex.id}`);
+    assert.equal(ex.ttsText.normalize('NFC'), clip.text, `ttsText mismatch on ${ex.id} -> ${ex.clipId}`);
+  }
+
+  const kanjiGroup = CRIB_GROUPS.find((g) => g.id === 'kanji');
+  assert.ok(kanjiGroup, 'missing kanji crib group');
+  assert.equal(kanjiGroup.examples.length, 6);
+  assert.ok(Array.isArray(kanjiGroup.signs) && kanjiGroup.signs.length === 9, 'expected 9 kanji signs');
+  for (const sign of kanjiGroup.signs) {
+    for (const key of ['kanji', 'reading', 'meaning', 'note']) {
+      assert.ok(typeof sign[key] === 'string' && sign[key].trim().length > 0, `missing sign.${key}`);
+      assert.equal(sign[key], sign[key].normalize('NFC'), `non-NFC sign.${key}`);
+    }
+  }
+
+  const animeGroup = CRIB_GROUPS.find((g) => g.id === 'anime');
+  assert.ok(animeGroup, 'missing anime crib group');
+  assert.equal(animeGroup.examples.length, 6);
+  for (const g of CRIB_GROUPS) {
+    if (g.id !== 'kanji') assert.equal(g.signs, undefined, `unexpected signs array on ${g.id}`);
+  }
 });
 
 test('all IDs are unique safe snake_case and all Japanese fields are NFC-normalized', () => {
