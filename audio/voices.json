@@ -1,0 +1,459 @@
+{
+  "modelId": "eleven_multilingual_v2",
+  "voices": {
+    "traveler": {
+      "voiceId": "41tAW1WJXflZnCnfrHpg",
+      "name": "Mobu - Calm Japanese Male"
+    },
+    "local": {
+      "voiceId": "aRRpAlz9zwsfcqvwusHA",
+      "name": "Rie - Natural Customer Care Agent"
+    }
+  },
+  "clips": {
+    "s1_ohayou": {
+      "requestId": "S7cCyOroxg2Ae6YG8GEB",
+      "characterCost": 19
+    },
+    "s1_onigiri": {
+      "requestId": "9EpFTF6UbOmijj2QwFQb",
+      "characterCost": 15
+    },
+    "s1_kore_kudasai": {
+      "requestId": "ASOqrsykpX9GTfFMwq1C",
+      "characterCost": 8
+    },
+    "s1_hotto": {
+      "requestId": "8HQebdVnrzl5UlXFVu9N",
+      "characterCost": 12
+    },
+    "s1_aisu": {
+      "requestId": "4rB8AmImkr6323wYl56X",
+      "characterCost": 12
+    },
+    "s1_tennai": {
+      "requestId": "WcwIym6x4ydJSF2tg9m7",
+      "characterCost": 8
+    },
+    "s1_mochi_kaeri": {
+      "requestId": "q0Xdh8OWPLA2FMv8EVak",
+      "characterCost": 12
+    },
+    "s1_fukuro_iranai": {
+      "requestId": "y46TlApp6gKOhv0Y0ShH",
+      "characterCost": 8
+    },
+    "s1_ikura": {
+      "requestId": "1sqlYcxSecBYiknEcsQB",
+      "characterCost": 10
+    },
+    "s1_kaado": {
+      "requestId": "T7Kz1Inz3FMXd52EYETU",
+      "characterCost": 10
+    },
+    "s2_sumimasen_yonin": {
+      "requestId": "6LUOKJjA7vUbhq5maCm1",
+      "characterCost": 12
+    },
+    "s2_eigo_menu": {
+      "requestId": "0Du0q0WJm2kIcV1eCpxm",
+      "characterCost": 14.000000000000002
+    },
+    "s2_omizu": {
+      "requestId": "AdePtabeyYVarUkp24OX",
+      "characterCost": 10.999999999999998
+    },
+    "s2_kore_onegai": {
+      "requestId": "AQ1VG1o7nsMRutJn0xob",
+      "characterCost": 10
+    },
+    "s2_juice": {
+      "requestId": "cRwB5uK6cRyXABgI793N",
+      "characterCost": 19
+    },
+    "s2_no_wasabi": {
+      "requestId": "OTVAFgNRlOLQ8yFPIMQq",
+      "characterCost": 13
+    },
+    "s2_kids_plates": {
+      "requestId": "inOhYe7juJFhfIS4LcUG",
+      "characterCost": 19
+    },
+    "s2_oishii": {
+      "requestId": "Mudzu5zsjXqjQBAA3K1X",
+      "characterCost": 7.000000000000001
+    },
+    "s2_okaikei": {
+      "requestId": "sP3VTOvXsqMNYDWycQwl",
+      "characterCost": 10
+    },
+    "s2_gochisousama": {
+      "requestId": "Z02u1G8Qal4eXF5UrbEK",
+      "characterCost": 10
+    },
+    "s3_kippu": {
+      "requestId": "WNoOfpPfxlYMgop8ZKC5",
+      "characterCost": 19
+    },
+    "s3_shinjuku": {
+      "requestId": "TQTFQrOY6EsFFoLPBm4n",
+      "characterCost": 10.999999999999998
+    },
+    "s3_chikai": {
+      "requestId": "pPP3MbsxnUkLvqOR48i5",
+      "characterCost": 10
+    },
+    "s3_migi_hidari": {
+      "requestId": "WKjDmdSBkizZ8JOSAW2m",
+      "characterCost": 10
+    },
+    "s3_massugu": {
+      "requestId": "DWSlaRueZlp9Tp6l2RAj",
+      "characterCost": 8
+    },
+    "s3_toilet": {
+      "requestId": "DpnHImph07ysXXZ7s3uD",
+      "characterCost": 10
+    },
+    "s3_norikae": {
+      "requestId": "jOYBaH3A6mbI53xaazFi",
+      "characterCost": 10.999999999999998
+    },
+    "s3_koko_orimasu": {
+      "requestId": "7bt7lSMbxOTCsR5VTNAY",
+      "characterCost": 7.000000000000001
+    },
+    "s3_taxi_juusho": {
+      "requestId": "Lwwmy000v9aCuErA3Fnh",
+      "characterCost": 10.999999999999998
+    },
+    "s3_deguchi": {
+      "requestId": "wxq0ZX0ee4dGOL1Cwrnk",
+      "characterCost": 10
+    },
+    "s4_mitemasu": {
+      "requestId": "kti3cYzaV0iGahfOHLYK",
+      "characterCost": 15
+    },
+    "s4_ikura": {
+      "requestId": "tCjhJqX4orF4MOKc4HHz",
+      "characterCost": 10
+    },
+    "s4_size": {
+      "requestId": "A3ijAgSpJAeM4yAmXpQp",
+      "characterCost": 13
+    },
+    "s4_iro": {
+      "requestId": "m1QvchOcRkTG8l1UkGHM",
+      "characterCost": 10
+    },
+    "s4_shichaku": {
+      "requestId": "e0I208QqLzVfLj35ZBAV",
+      "characterCost": 10.999999999999998
+    },
+    "s4_kore_kaimasu": {
+      "requestId": "2EvpHTFkhdwciXrrCWKp",
+      "characterCost": 8
+    },
+    "s4_menzei": {
+      "requestId": "gkJIujBdaIIe3bbg4R8j",
+      "characterCost": 9
+    },
+    "s4_nyuujou": {
+      "requestId": "NeOqSp3FnrmatS4SlGTj",
+      "characterCost": 18
+    },
+    "s4_shashin": {
+      "requestId": "xT7qpPbzjcafNwwrYU7Y",
+      "characterCost": 13
+    },
+    "s4_nanji_made": {
+      "requestId": "a9PtTw6nXhtcPFMd07n4",
+      "characterCost": 13
+    },
+    "s5_check_in": {
+      "requestId": "CgD9pUnNBsCkIe5bY0OR",
+      "characterCost": 20
+    },
+    "s5_booking": {
+      "requestId": "kVXnVO1sSa2SBdDuhNtp",
+      "characterCost": 9
+    },
+    "s5_wifi": {
+      "requestId": "wfGiczNhmD2rlspHi9aQ",
+      "characterCost": 17
+    },
+    "s5_nimotsu": {
+      "requestId": "Z5LUr69k5adw6vKutm1f",
+      "characterCost": 14.000000000000002
+    },
+    "s5_takkyubin": {
+      "requestId": "BK6V8OmDLX48ZeOyur3t",
+      "characterCost": 16
+    },
+    "s5_elevator": {
+      "requestId": "iDd6uppZnL3o5a1Yzz6B",
+      "characterCost": 13
+    },
+    "s5_taxi": {
+      "requestId": "cIeWCPJN1876GMneCjHm",
+      "characterCost": 15
+    },
+    "s5_yakkyoku": {
+      "requestId": "Y8w4iIObuiy4h0xjz9Am",
+      "characterCost": 12
+    },
+    "s5_zutsuu": {
+      "requestId": "2qxRd2o71PwPNldrCFTe",
+      "characterCost": 10.999999999999998
+    },
+    "s5_check_out": {
+      "requestId": "DUu0K6jdYdsd20qAV285",
+      "characterCost": 15
+    },
+    "s6_sumimasen": {
+      "requestId": "8OK3GzOF8ALThN9NISDs",
+      "characterCost": 20
+    },
+    "s6_eigo": {
+      "requestId": "hh94GgMSqCU6Vlkw89mC",
+      "characterCost": 9
+    },
+    "s6_yukkuri": {
+      "requestId": "9CcZqRn51XO6HekTASnd",
+      "characterCost": 10.999999999999998
+    },
+    "s6_mou_ichido": {
+      "requestId": "468j0kVg3T4MBRrWZKja",
+      "characterCost": 10.999999999999998
+    },
+    "s6_wakarimasen": {
+      "requestId": "uDdNfhpsafxXcfwlJLql",
+      "characterCost": 13
+    },
+    "s6_sukoshi": {
+      "requestId": "tV6U5UJSOv4ncAgb8DnU",
+      "characterCost": 12
+    },
+    "s6_isshuukan": {
+      "requestId": "LN6WXoKjc6OcQctDhtaJ",
+      "characterCost": 13
+    },
+    "s6_hajimete": {
+      "requestId": "a3Y6X0ObkhOD67PlZUhc",
+      "characterCost": 9
+    },
+    "s6_kirei": {
+      "requestId": "ijIpb7N41BvikRWnyR9h",
+      "characterCost": 10
+    },
+    "s6_sayonara": {
+      "requestId": "YvLPDx4AgkLvB3cNEW3A",
+      "characterCost": 18
+    },
+    "r1_atamemasu": {
+      "requestId": "AgKxkhjiQUpfsxhW3Wwp",
+      "characterCost": 10
+    },
+    "r1_fukuro": {
+      "requestId": "E0gHFMmJreG3hWMTPtnE",
+      "characterCost": 10.999999999999998
+    },
+    "r1_tennai": {
+      "requestId": "If0ZMUKq0aIxQEHwx5kv",
+      "characterCost": 13
+    },
+    "r1_reji_shiharai": {
+      "requestId": "GtoKvjBnOGa55DakiPrK",
+      "characterCost": 15
+    },
+    "r2_nansama": {
+      "requestId": "3WTGZI73rVPhg9DlScA6",
+      "characterCost": 10
+    },
+    "r2_chuumon": {
+      "requestId": "x939dXuAWk61seNDlnem",
+      "characterCost": 12
+    },
+    "r2_nomimono": {
+      "requestId": "9h3Uc34vs5mZqu16TmoD",
+      "characterCost": 13
+    },
+    "r2_osusume": {
+      "requestId": "KYAaaAldQxV9tq62giGT",
+      "characterCost": 19
+    },
+    "r3_sanbansen": {
+      "requestId": "X5QHz9zCqWmtokVZpXsK",
+      "characterCost": 13
+    },
+    "r3_gofun": {
+      "requestId": "tH4LSf7quHpDI0jxpnSr",
+      "characterCost": 12
+    },
+    "r3_migi": {
+      "requestId": "Ekol3IAaJU2CI8CDH1yD",
+      "characterCost": 12
+    },
+    "r3_tsugi_eki": {
+      "requestId": "6dQ0H8AnYc6eM7eEdI2e",
+      "characterCost": 12
+    },
+    "r4_tetsudai": {
+      "requestId": "30QmSqQciUkCwCM83Ppu",
+      "characterCost": 9
+    },
+    "r4_size_ok": {
+      "requestId": "7OYL1vikjx6PJ3FEQ7kY",
+      "characterCost": 17
+    },
+    "r4_kaado_ok": {
+      "requestId": "lrEBb6YDSi4OH7HHdMFx",
+      "characterCost": 10.999999999999998
+    },
+    "r4_goji_made": {
+      "requestId": "nKGdA7zivbTcqObLXqo6",
+      "characterCost": 10.999999999999998
+    },
+    "r5_passport": {
+      "requestId": "kOojLOrZHc3oAyLxckcf",
+      "characterCost": 17
+    },
+    "r5_asagohan_jikan": {
+      "requestId": "S38TMvq35aVTDdqa1T4x",
+      "characterCost": 14.000000000000002
+    },
+    "r5_rokkai": {
+      "requestId": "4A5ChkWAN4VF1QucKrVC",
+      "characterCost": 10.999999999999998
+    },
+    "r5_wifi_pass": {
+      "requestId": "zVogsY705iCGpsv05k9H",
+      "characterCost": 16
+    },
+    "r6_ii_yo": {
+      "requestId": "foOrT0V4vHriFxfo0UCS",
+      "characterCost": 15
+    },
+    "r6_doko_kara": {
+      "requestId": "fLalOEHPGWI5WWjLRrrR",
+      "characterCost": 13
+    },
+    "r6_hajimete_q": {
+      "requestId": "HEfaoI3TqGpOdLE56KUZ",
+      "characterCost": 10
+    },
+    "r6_tanoshinde": {
+      "requestId": "Pm4zJetB9Pw1Kupa4rXU",
+      "characterCost": 14.000000000000002
+    },
+    "cr_hai": {
+      "requestId": "lFGxs88aqByU2FE1Hlam",
+      "characterCost": 2
+    },
+    "cr_iie": {
+      "requestId": "OQcrSzWfkiqs6TLcSp9b",
+      "characterCost": 3
+    },
+    "cr_sushi": {
+      "requestId": "LMeoRjIMdy7gqphNfpwR",
+      "characterCost": 2
+    },
+    "cr_eki": {
+      "requestId": "Lp3xirVRPYXMC0BtVtJU",
+      "characterCost": 1
+    },
+    "cr_ocha": {
+      "requestId": "ptoPSKyoy7JbbsWFSQTj",
+      "characterCost": 2
+    },
+    "cr_arigatou": {
+      "requestId": "b5PD6cRkuPiPLsrl8lIM",
+      "characterCost": 5
+    },
+    "cr_toukyou": {
+      "requestId": "WjFRhRbb9ce0Ss0QZTxi",
+      "characterCost": 2
+    },
+    "cr_ramen": {
+      "requestId": "uLTIUGrQ5F4LmDL9r7ST",
+      "characterCost": 4
+    },
+    "cr_obasan": {
+      "requestId": "IcxcaO4yFZH2MEceC2GL",
+      "characterCost": 10
+    },
+    "cr_kippu": {
+      "requestId": "or2R3S8xHQdv1HkrSLa8",
+      "characterCost": 2
+    },
+    "cr_matcha": {
+      "requestId": "YDIKYOwogqHUrSVOLF5n",
+      "characterCost": 2
+    },
+    "cr_chotto": {
+      "requestId": "GiIr1MnDSYfg5UCFyXCf",
+      "characterCost": 4
+    },
+    "cr_desu": {
+      "requestId": "wDo8QgCnyxkyaVOnLJyh",
+      "characterCost": 4
+    },
+    "ls_onegai": {
+      "requestId": "muJ7uHff44KOclVHBmnD",
+      "characterCost": 7.000000000000001
+    },
+    "cr_konnichiwa": {
+      "requestId": "pzwfPRDVLm56hm5fT3Et",
+      "characterCost": 5
+    },
+    "cr_shinkansen": {
+      "requestId": "7Q7GPg3EzuRq32AB9s7y",
+      "characterCost": 3
+    },
+    "ls_sumimasen": {
+      "requestId": "LVH8WjwuY6ecQeHNFRxw",
+      "characterCost": 6
+    },
+    "ls_arigatou": {
+      "requestId": "z9abmJEoeg3UCTv1vt2N",
+      "characterCost": 10.999999999999998
+    },
+    "ls_hai_onegai": {
+      "requestId": "FYxXe2SEZgSbVTBqWA8G",
+      "characterCost": 10
+    },
+    "ls_iie_daijoubu": {
+      "requestId": "fqJuqUcZeEBF8H9zIzpc",
+      "characterCost": 10
+    },
+    "ls_koohii": {
+      "requestId": "4gOevhic6QEvVYLh3iPP",
+      "characterCost": 10
+    },
+    "ls_kore_onegai": {
+      "requestId": "jXBoWaPfSGq24qWdK1dc",
+      "characterCost": 10
+    },
+    "ls_yonin": {
+      "requestId": "jTMhYHinBYKM9guNErmh",
+      "characterCost": 6
+    },
+    "ls_suica": {
+      "requestId": "QBgUL4J8zMc497Zvc1Sz",
+      "characterCost": 10
+    },
+    "ls_yoyaku": {
+      "requestId": "GU0dZmetPYNM4VGbyaYb",
+      "characterCost": 8
+    },
+    "ls_asagohan": {
+      "requestId": "P1Ct5wpjO3baVaDBxGU4",
+      "characterCost": 12
+    },
+    "ls_shitsurei": {
+      "requestId": "7b8hn2s9Wwl8EErk2XZz",
+      "characterCost": 6
+    }
+  }
+}
