@@ -259,7 +259,7 @@ function bootstrap() {
           ${renderArt('crib_badge', { size: 48 })}
           <span>
             <strong>Pronunciation crib</strong>
-            <span class="small muted">Pure vowels, long beats, double consonants, and whispered endings.</span>
+            <span class="small muted">Pure vowels, long beats, kanji traps, and anime-to-polite shortcuts.</span>
           </span>
         </a>
       </nav>
@@ -763,8 +763,8 @@ function bootstrap() {
         ${HOME_LINK}
       </div>
       <h1 id="main-title" tabindex="-1">Pronunciation crib</h1>
-      <p class="muted">Four quick sound rules so spoken Japanese clicks faster across Japan.</p>
-      <div class="segmented crib-tabs" role="tablist" aria-label="Pronunciation rules">
+      <p class="muted">Six quick guides: four sound rules, Chinese-character kanji traps, and anime-to-polite upgrades.</p>
+      <div class="segmented crib-tabs" role="tablist" aria-label="Crib guides">
         ${CRIB_GROUPS.map((g) => {
           const selected = g.id === activeGroup.id;
           return `<button type="button" role="tab" id="tab-${esc(g.id)}" aria-selected="${selected ? 'true' : 'false'}" tabindex="${selected ? '0' : '-1'}" data-crib-tab="${esc(g.id)}">${esc(g.title)}</button>`;
@@ -789,6 +789,18 @@ function bootstrap() {
             </li>
           `).join('')}
         </ul>
+        ${activeGroup.signs?.length ? `
+          <h3 class="crib-subhead">Signs &amp; traps to spot</h3>
+          <ul class="crib-signs">
+            ${activeGroup.signs.map((s) => `
+              <li class="crib-sign-row">
+                <p class="crib-sign-kanji" lang="ja">${esc(s.kanji)} <span class="romaji">${esc(s.reading)}</span></p>
+                <p><strong>${esc(s.meaning)}</strong></p>
+                <p class="small muted">${esc(s.note)}</p>
+              </li>
+            `).join('')}
+          </ul>
+        ` : ''}
       </section>
     `;
   }
