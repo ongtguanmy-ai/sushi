@@ -210,20 +210,34 @@ def run_prefix_suite(browser, base_url: str, prefix_label: str, shot_dir: Path |
             assert_no_overflow(page, f"{prefix_label}/pocket")
             checks += 1
 
-            # 7. Pronunciation Crib: 4 tabs via click and ArrowRight
+            # 7. Pronunciation Crib: 6 tabs via click, ArrowRight, and End
             page.goto(f"{base_url}index.html#/crib", wait_until="networkidle")
-            assert page.locator('[role="tab"]').count() == 4
+            assert page.locator('[role="tab"]').count() == 6
             assert page.get_attribute("#tab-vowels", "aria-selected") == "true"
+            assert page.locator(".crib-signs").count() == 0
             page.focus("#tab-vowels")
             page.keyboard.press("ArrowRight")
             assert page.get_attribute("#tab-long", "aria-selected") == "true"
-            page.click("#tab-double")
-            assert page.get_attribute("#tab-double", "aria-selected") == "true"
-            page.click("#tab-whisper")
-            assert page.get_attribute("#tab-whisper", "aria-selected") == "true"
-            assert_no_overflow(page, f"{prefix_label}/crib")
+            page.keyboard.press("End")
+            assert page.get_attribute("#tab-anime", "aria-selected") == "true"
+            assert page.locator(".crib-anime-from").count() == 6
+            assert page.locator(".crib-signs").count() == 0
+            assert_no_overflow(page, f"{prefix_label}/crib-anime")
+            if prefix_label == "root":
+                maybe_shot(page, shot_dir, "mobile-crib-anime")
+            page.click("#tab-kanji")
+            assert page.get_attribute("#tab-kanji", "aria-selected") == "true"
+            assert page.locator(".crib-sign-row").count() == 9
+            assert_no_overflow(page, f"{prefix_label}/crib-kanji")
             if prefix_label == "root":
                 maybe_shot(page, shot_dir, "mobile-crib")
+            page.click("#tab-double")
+            assert page.get_attribute("#tab-double", "aria-selected") == "true"
+            assert page.locator(".crib-signs").count() == 0
+            page.click("#tab-whisper")
+            assert page.get_attribute("#tab-whisper", "aria-selected") == "true"
+            assert page.locator(".crib-signs").count() == 0
+            assert_no_overflow(page, f"{prefix_label}/crib")
             checks += 1
 
             # 8. check.html: invalid backup safe, valid SSH1. round-trip, native dialog Cancel & Reset
@@ -334,7 +348,12 @@ def run_prefix_suite(browser, base_url: str, prefix_label: str, shot_dir: Path |
             page.wait_for_selector("[data-step]")
             maybe_shot(page, shot_dir, "desktop-lesson-1")
             page.goto(f"{base_url}index.html#/crib", wait_until="networkidle")
+            page.click("#tab-kanji")
+            assert_no_overflow(page, "desktop/crib-kanji")
             maybe_shot(page, shot_dir, "desktop-crib")
+            page.click("#tab-anime")
+            assert_no_overflow(page, "desktop/crib-anime")
+            maybe_shot(page, shot_dir, "desktop-crib-anime")
 
         assert not console_errors, f"Console errors on {prefix_label}/{vp_name}: {console_errors}"
         assert not page_errors, f"Page errors on {prefix_label}/{vp_name}: {page_errors}"
