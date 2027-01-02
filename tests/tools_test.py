@@ -25,7 +25,7 @@ class AudioSyncAndBuildTests(unittest.TestCase):
 
         shutil.copy(ROOT / "package.json", root / "package.json")
         shutil.copy(ROOT / "js" / "scenes.js", root / "js" / "scenes.js")
-        shutil.copy(ROOT / "audio" / "manifest.json", root / "audio" / "manifest.json")
+        (root / "audio" / "manifest.json").write_text(json.dumps({"version": 1, "clips": {}}), encoding="utf-8")
         (root / "index.html").write_text(
             '<!doctype html><html lang="en-GB"><head><link rel="stylesheet" href="style.css"></head><body></body></html>',
             encoding="utf-8",

@@ -16,8 +16,9 @@
       "characterCost": 19
     },
     "s1_onigiri": {
-      "requestId": "9EpFTF6UbOmijj2QwFQb",
-      "characterCost": 15
+      "requestId": "HdubUloT0AFU3FNJKrTn",
+      "characterCost": 16,
+      "spokenText": "さけのおにぎりをふたつください。"
     },
     "s1_kore_kudasai": {
       "requestId": "ASOqrsykpX9GTfFMwq1C",
@@ -40,8 +41,9 @@
       "characterCost": 12
     },
     "s1_fukuro_iranai": {
-      "requestId": "y46TlApp6gKOhv0Y0ShH",
-      "characterCost": 8
+      "requestId": "T81IjY2qmbaj9WdHaMRW",
+      "characterCost": 10,
+      "spokenText": "ふくろはいりません。"
     },
     "s1_ikura": {
       "requestId": "1sqlYcxSecBYiknEcsQB",
@@ -76,8 +78,9 @@
       "characterCost": 13
     },
     "s2_kids_plates": {
-      "requestId": "inOhYe7juJFhfIS4LcUG",
-      "characterCost": 19
+      "requestId": "hQdDhsQkZljLE9jOOFtQ",
+      "characterCost": 20,
+      "spokenText": "子供用のとりざらとフォークはありますか？"
     },
     "s2_oishii": {
       "requestId": "Mudzu5zsjXqjQBAA3K1X",
@@ -92,20 +95,23 @@
       "characterCost": 10
     },
     "s3_kippu": {
-      "requestId": "WNoOfpPfxlYMgop8ZKC5",
-      "characterCost": 19
+      "requestId": "wZGBTsuh6sOgsj04uThW",
+      "characterCost": 20,
+      "spokenText": "すみません、新宿までのきっぷをください。"
     },
     "s3_shinjuku": {
-      "requestId": "TQTFQrOY6EsFFoLPBm4n",
-      "characterCost": 10.999999999999998
+      "requestId": "qacK9aWnoDixrpdKQ5ID",
+      "characterCost": 12,
+      "spokenText": "京都えきにいきたいです。"
     },
     "s3_chikai": {
       "requestId": "pPP3MbsxnUkLvqOR48i5",
       "characterCost": 10
     },
     "s3_migi_hidari": {
-      "requestId": "WKjDmdSBkizZ8JOSAW2m",
-      "characterCost": 10
+      "requestId": "r92QNYiECo4b3jkAERPw",
+      "characterCost": 13,
+      "spokenText": "みぎですか、ひだりですか？"
     },
     "s3_massugu": {
       "requestId": "DWSlaRueZlp9Tp6l2RAj",
@@ -120,8 +126,9 @@
       "characterCost": 10.999999999999998
     },
     "s3_koko_orimasu": {
-      "requestId": "7bt7lSMbxOTCsR5VTNAY",
-      "characterCost": 7.000000000000001
+      "requestId": "ME3yba12KCZmBroxwv8V",
+      "characterCost": 8,
+      "spokenText": "つぎでおります。"
     },
     "s3_taxi_juusho": {
       "requestId": "Lwwmy000v9aCuErA3Fnh",
@@ -148,16 +155,18 @@
       "characterCost": 10
     },
     "s4_shichaku": {
-      "requestId": "e0I208QqLzVfLj35ZBAV",
-      "characterCost": 10.999999999999998
+      "requestId": "m6We6GVCnYFialFQmEt4",
+      "characterCost": 13,
+      "spokenText": "しちゃくしてもいいですか？"
     },
     "s4_kore_kaimasu": {
       "requestId": "2EvpHTFkhdwciXrrCWKp",
       "characterCost": 8
     },
     "s4_menzei": {
-      "requestId": "gkJIujBdaIIe3bbg4R8j",
-      "characterCost": 9
+      "requestId": "w3ni3V6PZRRpWWpzwULc",
+      "characterCost": 10.999999999999998,
+      "spokenText": "めんぜいになりますか？"
     },
     "s4_nyuujou": {
       "requestId": "NeOqSp3FnrmatS4SlGTj",
@@ -176,8 +185,9 @@
       "characterCost": 20
     },
     "s5_booking": {
-      "requestId": "kVXnVO1sSa2SBdDuhNtp",
-      "characterCost": 9
+      "requestId": "z5dgbFlS65ofbOLv1P8U",
+      "characterCost": 12,
+      "spokenText": "予約のかくにんしょです。"
     },
     "s5_wifi": {
       "requestId": "wfGiczNhmD2rlspHi9aQ",
@@ -200,12 +210,14 @@
       "characterCost": 15
     },
     "s5_yakkyoku": {
-      "requestId": "Y8w4iIObuiy4h0xjz9Am",
-      "characterCost": 12
+      "requestId": "kPZuv5UByv3weFf51bWX",
+      "characterCost": 16,
+      "spokenText": "ちかくにやっきょくはありますか？"
     },
     "s5_zutsuu": {
-      "requestId": "2qxRd2o71PwPNldrCFTe",
-      "characterCost": 10.999999999999998
+      "requestId": "9oy9xBAw0dMR31KBmcMO",
+      "characterCost": 14.000000000000002,
+      "spokenText": "ずつうのくすりはありますか？"
     },
     "s5_check_out": {
       "requestId": "DUu0K6jdYdsd20qAV285",
@@ -256,12 +268,14 @@
       "characterCost": 10
     },
     "r1_fukuro": {
-      "requestId": "E0gHFMmJreG3hWMTPtnE",
-      "characterCost": 10.999999999999998
+      "requestId": "dIzfOlXR4SezgsQXB4za",
+      "characterCost": 14.000000000000002,
+      "spokenText": "レジぶくろはごりようですか？"
     },
     "r1_tennai": {
-      "requestId": "If0ZMUKq0aIxQEHwx5kv",
-      "characterCost": 13
+      "requestId": "gJDp1FWz0BCc2zPa5GpT",
+      "characterCost": 13,
+      "spokenText": "店内でおめしあがりですか？"
     },
     "r1_reji_shiharai": {
       "requestId": "GtoKvjBnOGa55DakiPrK",
@@ -280,8 +294,9 @@
       "characterCost": 13
     },
     "r2_osusume": {
-      "requestId": "KYAaaAldQxV9tq62giGT",
-      "characterCost": 19
+      "requestId": "IRtDM2Go4wigBUb4TwwV",
+      "characterCost": 19,
+      "spokenText": "ほんじつのみそラーメンがおすすめです。"
     },
     "r3_sanbansen": {
       "requestId": "X5QHz9zCqWmtokVZpXsK",
@@ -292,12 +307,14 @@
       "characterCost": 12
     },
     "r3_migi": {
-      "requestId": "Ekol3IAaJU2CI8CDH1yD",
-      "characterCost": 12
+      "requestId": "S37XwX1zm6oyjsRv5ZGc",
+      "characterCost": 13,
+      "spokenText": "まっすぐいって、みぎです。"
     },
     "r3_tsugi_eki": {
-      "requestId": "6dQ0H8AnYc6eM7eEdI2e",
-      "characterCost": 12
+      "requestId": "xXtC8gFr9CsgkwxGWQti",
+      "characterCost": 14.000000000000002,
+      "spokenText": "つぎのえきでおりてください。"
     },
     "r4_tetsudai": {
       "requestId": "30QmSqQciUkCwCM83Ppu",
@@ -308,8 +325,9 @@
       "characterCost": 17
     },
     "r4_kaado_ok": {
-      "requestId": "lrEBb6YDSi4OH7HHdMFx",
-      "characterCost": 10.999999999999998
+      "requestId": "5kkUz8HjERHy04ZdTZKd",
+      "characterCost": 14.000000000000002,
+      "spokenText": "タッチけっさいもつかえます。"
     },
     "r4_goji_made": {
       "requestId": "nKGdA7zivbTcqObLXqo6",
@@ -328,16 +346,18 @@
       "characterCost": 10.999999999999998
     },
     "r5_wifi_pass": {
-      "requestId": "zVogsY705iCGpsv05k9H",
-      "characterCost": 16
+      "requestId": "dMivvPhr1aAaOSrmBPs7",
+      "characterCost": 17,
+      "spokenText": "パスワードはかみにかいてあります。"
     },
     "r6_ii_yo": {
       "requestId": "foOrT0V4vHriFxfo0UCS",
       "characterCost": 15
     },
     "r6_doko_kara": {
-      "requestId": "fLalOEHPGWI5WWjLRrrR",
-      "characterCost": 13
+      "requestId": "YmfJ5B14x6TImaYaLOGB",
+      "characterCost": 13,
+      "spokenText": "どちらからこられましたか？"
     },
     "r6_hajimete_q": {
       "requestId": "HEfaoI3TqGpOdLE56KUZ",
@@ -356,12 +376,14 @@
       "characterCost": 3
     },
     "cr_sushi": {
-      "requestId": "LMeoRjIMdy7gqphNfpwR",
-      "characterCost": 2
+      "requestId": "HflWcNua5pdYbrgtgPwh",
+      "characterCost": 2,
+      "spokenText": "すし"
     },
     "cr_eki": {
-      "requestId": "Lp3xirVRPYXMC0BtVtJU",
-      "characterCost": 1
+      "requestId": "i9JEsi5fK4xIwS91JJDW",
+      "characterCost": 2,
+      "spokenText": "えき"
     },
     "cr_ocha": {
       "requestId": "ptoPSKyoy7JbbsWFSQTj",
@@ -372,8 +394,9 @@
       "characterCost": 5
     },
     "cr_toukyou": {
-      "requestId": "WjFRhRbb9ce0Ss0QZTxi",
-      "characterCost": 2
+      "requestId": "rOI1IRRmUieNobiLHeq0",
+      "characterCost": 5,
+      "spokenText": "とうきょう"
     },
     "cr_ramen": {
       "requestId": "uLTIUGrQ5F4LmDL9r7ST",
@@ -384,12 +407,14 @@
       "characterCost": 10
     },
     "cr_kippu": {
-      "requestId": "or2R3S8xHQdv1HkrSLa8",
-      "characterCost": 2
+      "requestId": "i2FF05s3xV7e4KQN9o36",
+      "characterCost": 3,
+      "spokenText": "きっぷ"
     },
     "cr_matcha": {
-      "requestId": "YDIKYOwogqHUrSVOLF5n",
-      "characterCost": 2
+      "requestId": "HXlcWujdaDi9oAVDnSfz",
+      "characterCost": 4,
+      "spokenText": "まっちゃ"
     },
     "cr_chotto": {
       "requestId": "GiIr1MnDSYfg5UCFyXCf",
@@ -448,12 +473,14 @@
       "characterCost": 8
     },
     "ls_asagohan": {
-      "requestId": "P1Ct5wpjO3baVaDBxGU4",
-      "characterCost": 12
+      "requestId": "9KBONSpfAUajPjM9bjrn",
+      "characterCost": 13,
+      "spokenText": "あさごはんはなんじですか？"
     },
     "ls_shitsurei": {
-      "requestId": "7b8hn2s9Wwl8EErk2XZz",
-      "characterCost": 6
+      "requestId": "T6HFZdPwK9nvuLDhS0Rs",
+      "characterCost": 8,
+      "spokenText": "しつれいします。"
     }
   }
 }

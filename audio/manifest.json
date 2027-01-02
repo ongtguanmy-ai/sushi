@@ -13,8 +13,8 @@
       "name": "Rie - Natural Customer Care Agent"
     }
   },
-  "generatedAt": "2027-01-02T11:31:21.077261Z",
-  "totalCharacterCost": 1201.0,
+  "generatedAt": "2027-01-02T11:56:09.641922Z",
+  "totalCharacterCost": 1245.0,
   "clips": {
     "s1_ohayou": {
       "sourceHash": "b227ee37ae0098b73327947f35057e3ab2aeafc3217bdc1ea921dfceee0ad21b",
@@ -29,14 +29,14 @@
     },
     "s1_onigiri": {
       "sourceHash": "e94aefc431676c7aec70e2acb1b79188463bbcb12689dab6e82071850d27dd4f",
-      "mp3Sha256": "9f17aa3464e0b893377ab493f18ab3049adacdeb83e86a138c9245a8bcfa3cd8",
+      "mp3Sha256": "f859433a5a774804621d97144b7a51c0e3ffb89d4ca285b25ecf42120279a237",
       "text": "鮭のおにぎりをふたつください。",
       "voice": "traveler",
       "audioUrl": "audio/s1_onigiri.mp3",
       "slowUrl": "audio/s1_onigiri_slow.mp3",
-      "bytes": 16135,
-      "characterCost": 15,
-      "requestId": "9EpFTF6UbOmijj2QwFQb"
+      "bytes": 16971,
+      "characterCost": 16,
+      "requestId": "HdubUloT0AFU3FNJKrTn"
     },
     "s1_kore_kudasai": {
       "sourceHash": "ed8c92eefb79dca7a422ba5653a635b2ec4eacdfb1ed821ece6112dadd269eb0",
@@ -95,14 +95,14 @@
     },
     "s1_fukuro_iranai": {
       "sourceHash": "44994f0fa8c5319696d433d6ce14cb095f617f5b4def8c1a312322269992370e",
-      "mp3Sha256": "26a349112a2284ded1db3c30f1f5f6f14243e683cfe523adcad44e37807e2dc9",
+      "mp3Sha256": "a5c6483e70f6a98de3438453b49c855ccf0900a03fd706edcbe8d4a2fba3c9e9",
       "text": "袋はいりません。",
       "voice": "traveler",
       "audioUrl": "audio/s1_fukuro_iranai.mp3",
       "slowUrl": "audio/s1_fukuro_iranai_slow.mp3",
-      "bytes": 10493,
-      "characterCost": 8,
-      "requestId": "y46TlApp6gKOhv0Y0ShH"
+      "bytes": 11746,
+      "characterCost": 10,
+      "requestId": "T81IjY2qmbaj9WdHaMRW"
     },
     "s1_ikura": {
       "sourceHash": "0207d2e484853ac35d5d078010f7c01e5b222a13bbf656e20dfadacbd56cae31",
@@ -194,14 +194,14 @@
     },
     "s2_kids_plates": {
       "sourceHash": "af5259c897b022a0201062ff78e8f164a26603477647e9f25d1074b445b4f183",
-      "mp3Sha256": "9a5bcac24f4e158ec02990422e0c06c0f20f4aafc9f2c3eba4d614f8331956a9",
+      "mp3Sha256": "d05eb749249dc1df0442db30d527bd039b49434cf6acc2806ad7cc31c2200dd9",
       "text": "子供用の取り皿とフォークはありますか？",
       "voice": "traveler",
       "audioUrl": "audio/s2_kids_plates.mp3",
       "slowUrl": "audio/s2_kids_plates_slow.mp3",
-      "bytes": 20524,
-      "characterCost": 19,
-      "requestId": "inOhYe7juJFhfIS4LcUG"
+      "bytes": 21359,
+      "characterCost": 20,
+      "requestId": "hQdDhsQkZljLE9jOOFtQ"
     },
     "s2_oishii": {
       "sourceHash": "1f9d7597dc698b1afab3695bb232764e8a44ee1713fc5df642f14cd9e9ffcaad",
@@ -238,25 +238,25 @@
     },
     "s3_kippu": {
       "sourceHash": "5964e21f4914afdb9c74a7dd0e7ea7b788214cc0622602a6b40b6c97024516e5",
-      "mp3Sha256": "073bdf8bb1418654f4f2da62edffa4d3f56c54b8988de2cf40cb4edcfacbe989",
+      "mp3Sha256": "611000f78cdad207e070fb34fed1f6496fd52957f5985aba87bc77bfc28c6f4d",
       "text": "すみません、新宿までの切符をください。",
       "voice": "traveler",
       "audioUrl": "audio/s3_kippu.mp3",
       "slowUrl": "audio/s3_kippu_slow.mp3",
-      "bytes": 21359,
-      "characterCost": 19,
-      "requestId": "WNoOfpPfxlYMgop8ZKC5"
+      "bytes": 20315,
+      "characterCost": 20,
+      "requestId": "wZGBTsuh6sOgsj04uThW"
     },
     "s3_shinjuku": {
       "sourceHash": "139653068174669229f9e9d642065544334ce36f78628692c154cc5672df242d",
-      "mp3Sha256": "36228bdab7b58cd1c46d032474dc0d77f9a3024588d8fd073766411ec281d273",
+      "mp3Sha256": "acb68590f6cdebe74a303dac722491a386fbdca5ec1ff13fc224920c886478ef",
       "text": "京都駅に行きたいです。",
       "voice": "traveler",
       "audioUrl": "audio/s3_shinjuku.mp3",
       "slowUrl": "audio/s3_shinjuku_slow.mp3",
-      "bytes": 13836,
-      "characterCost": 10.999999999999998,
-      "requestId": "TQTFQrOY6EsFFoLPBm4n"
+      "bytes": 12791,
+      "characterCost": 12,
+      "requestId": "qacK9aWnoDixrpdKQ5ID"
     },
     "s3_chikai": {
       "sourceHash": "f7f71dafc5a917a7fb9f67885afe500bf03b5906146925c42ef3971a85647b24",
@@ -271,14 +271,14 @@
     },
     "s3_migi_hidari": {
       "sourceHash": "fc5bf2b67ef46d1010a0af371db216d4a0ee3d786c6c75f3c0a4e3574d5ed158",
-      "mp3Sha256": "d5c858b963089e2c10f9dedd0a4530c0dec6ad33f027a4513a60df92670aeb00",
+      "mp3Sha256": "12881b772727f9def05e04016ed63a6b92346df9a013bf50eab3633fc2ef2abf",
       "text": "右ですか、左ですか？",
       "voice": "traveler",
       "audioUrl": "audio/s3_migi_hidari.mp3",
       "slowUrl": "audio/s3_migi_hidari_slow.mp3",
-      "bytes": 12164,
-      "characterCost": 10,
-      "requestId": "WKjDmdSBkizZ8JOSAW2m"
+      "bytes": 13209,
+      "characterCost": 13,
+      "requestId": "r92QNYiECo4b3jkAERPw"
     },
     "s3_massugu": {
       "sourceHash": "545b5df96b8e4698423db55532983707a709f71d6d721c0284ec63615fa9160a",
@@ -315,14 +315,14 @@
     },
     "s3_koko_orimasu": {
       "sourceHash": "6d3e44f17baaaa399ee41750ca74e89c07008b27c50935af776e9b56a109302b",
-      "mp3Sha256": "8159c35c4e11f371209e41377872359543b96cf999102db938b7573700359da1",
+      "mp3Sha256": "9830d5030d8466986a11ce4a6116c405c0b1b497073e6607531217d9ab21dd39",
       "text": "次で降ります。",
       "voice": "traveler",
       "audioUrl": "audio/s3_koko_orimasu.mp3",
       "slowUrl": "audio/s3_koko_orimasu_slow.mp3",
-      "bytes": 11328,
-      "characterCost": 7.000000000000001,
-      "requestId": "7bt7lSMbxOTCsR5VTNAY"
+      "bytes": 10493,
+      "characterCost": 8,
+      "requestId": "ME3yba12KCZmBroxwv8V"
     },
     "s3_taxi_juusho": {
       "sourceHash": "37449d335f5fb540c6757ac40d8ed6c1d9281cf7f7ab0610bfe0c9a10b992bed",
@@ -392,14 +392,14 @@
     },
     "s4_shichaku": {
       "sourceHash": "269aeb5c8eb30d4630f4caf38a786efd5380dcc6721b2debf07a0ffd78dccc36",
-      "mp3Sha256": "fda8245ae2b31d1ba4e4ded28743e41b165135c9b5fb270f4a4b7c85ab99f164",
+      "mp3Sha256": "5e400a1d7866ba7c5a4040d8c2d0f8e07e7426be36aa6551408fa746b406eb55",
       "text": "試着してもいいですか？",
       "voice": "traveler",
       "audioUrl": "audio/s4_shichaku.mp3",
       "slowUrl": "audio/s4_shichaku_slow.mp3",
-      "bytes": 13209,
-      "characterCost": 10.999999999999998,
-      "requestId": "e0I208QqLzVfLj35ZBAV"
+      "bytes": 12791,
+      "characterCost": 13,
+      "requestId": "m6We6GVCnYFialFQmEt4"
     },
     "s4_kore_kaimasu": {
       "sourceHash": "4793090301452041d48e7ce0f3f202326faf9bc0e0064e3a9c56ed333630900b",
@@ -414,14 +414,14 @@
     },
     "s4_menzei": {
       "sourceHash": "3d4c7b5fdcd6236e4e8dd8e4ca7600dce57be3ba5e08604523a6c0a0a3bc5d78",
-      "mp3Sha256": "5bb9f476aa193f4d14b42281899e822e0e4d2c6ab8306af7061a4446a3a681ca",
+      "mp3Sha256": "50f64fb588653535fdd3944106556dd7900c7a8463185686d3197d0002c0a3f5",
       "text": "免税になりますか？",
       "voice": "traveler",
       "audioUrl": "audio/s4_menzei.mp3",
       "slowUrl": "audio/s4_menzei_slow.mp3",
-      "bytes": 12164,
-      "characterCost": 9,
-      "requestId": "gkJIujBdaIIe3bbg4R8j"
+      "bytes": 12791,
+      "characterCost": 10.999999999999998,
+      "requestId": "w3ni3V6PZRRpWWpzwULc"
     },
     "s4_nyuujou": {
       "sourceHash": "0c6cb6ca190094745cdf072a346878dcd2ba86cbdeaa0884e7296e8eca200414",
@@ -469,14 +469,14 @@
     },
     "s5_booking": {
       "sourceHash": "3f23ac3ba6ff4f8030d0525ff911d0b53a9930e05464ea0e719946ed6dda0bad",
-      "mp3Sha256": "fd75f2cbe76800c7a35ae96b631549fb17f9401690616db6db332f894aacd6eb",
+      "mp3Sha256": "b4edddf2d09c2b50bbed7b845970f84dd5c34184791a5739961eb7576c4c1c09",
       "text": "予約の確認書です。",
       "voice": "traveler",
       "audioUrl": "audio/s5_booking.mp3",
       "slowUrl": "audio/s5_booking_slow.mp3",
       "bytes": 13836,
-      "characterCost": 9,
-      "requestId": "kVXnVO1sSa2SBdDuhNtp"
+      "characterCost": 12,
+      "requestId": "z5dgbFlS65ofbOLv1P8U"
     },
     "s5_wifi": {
       "sourceHash": "be03d70ee4078e4c9221ed7a188ed0d74b06ae6fcdf8c76301d1cd4b799563da",
@@ -535,25 +535,25 @@
     },
     "s5_yakkyoku": {
       "sourceHash": "0961774be9484d544b6a0413443378d8041ba5bfe511e4dc075c5b6c800c8e0a",
-      "mp3Sha256": "bbcc684ff7a1c24164617b5f04462507181f9811ee046f4559d7ff2273e135e4",
+      "mp3Sha256": "99658fee268dcdbf6a74b02637e36f1719873325400e466c06799a19f503cfd7",
       "text": "近くに薬局はありますか？",
       "voice": "traveler",
       "audioUrl": "audio/s5_yakkyoku.mp3",
       "slowUrl": "audio/s5_yakkyoku_slow.mp3",
-      "bytes": 14254,
-      "characterCost": 12,
-      "requestId": "Y8w4iIObuiy4h0xjz9Am"
+      "bytes": 15717,
+      "characterCost": 16,
+      "requestId": "kPZuv5UByv3weFf51bWX"
     },
     "s5_zutsuu": {
       "sourceHash": "b89b4b63b46ac546210e65157227127b6ac47a20891b86437d208795ba3585db",
-      "mp3Sha256": "9d1d94481a4a1df8f47d23cdbab2ff9bf45241714f35a76201ef1ecb1f1f4bec",
+      "mp3Sha256": "c6ba92197b845066f699fe4624b1ef56dab0eab84a258a03ccc2f3df864caefa",
       "text": "頭痛の薬はありますか？",
       "voice": "traveler",
       "audioUrl": "audio/s5_zutsuu.mp3",
       "slowUrl": "audio/s5_zutsuu_slow.mp3",
       "bytes": 13836,
-      "characterCost": 10.999999999999998,
-      "requestId": "2qxRd2o71PwPNldrCFTe"
+      "characterCost": 14.000000000000002,
+      "requestId": "9oy9xBAw0dMR31KBmcMO"
     },
     "s5_check_out": {
       "sourceHash": "975c2358c600c45ca30d5075d5fba9be7b57544e5ac57ff6f5171f10d96b903d",
@@ -689,25 +689,25 @@
     },
     "r1_fukuro": {
       "sourceHash": "b7a41859fcb27f6c458e19380dcd27d7abb833c87361564d406197de551a6ccd",
-      "mp3Sha256": "db17535124c761a5e085a03286093dda4c8dee56bf28167f9770f02686df74fb",
+      "mp3Sha256": "0f24957a5b136110617a7447d49a5dd9524f25002bd2f13163519ba41e0558f5",
       "text": "レジ袋はご利用ですか？",
       "voice": "local",
       "audioUrl": "audio/r1_fukuro.mp3",
       "slowUrl": "audio/r1_fukuro_slow.mp3",
       "bytes": 13836,
-      "characterCost": 10.999999999999998,
-      "requestId": "E0gHFMmJreG3hWMTPtnE"
+      "characterCost": 14.000000000000002,
+      "requestId": "dIzfOlXR4SezgsQXB4za"
     },
     "r1_tennai": {
       "sourceHash": "5ef68c26196767d23164b38caf92b5e3a28bde74dc451a98274e961fb95dd2a0",
-      "mp3Sha256": "1ec458533008e29552cfe1b5d9e552f6dfc4238201de701ac867767c64b5527d",
+      "mp3Sha256": "47d5fc10ea2f1aace8bca66775729a6db4c6f7a9fd819a96d18b9c7da3779c23",
       "text": "店内でお召し上がりですか？",
       "voice": "local",
       "audioUrl": "audio/r1_tennai.mp3",
       "slowUrl": "audio/r1_tennai_slow.mp3",
-      "bytes": 16135,
+      "bytes": 15090,
       "characterCost": 13,
-      "requestId": "If0ZMUKq0aIxQEHwx5kv"
+      "requestId": "gJDp1FWz0BCc2zPa5GpT"
     },
     "r1_reji_shiharai": {
       "sourceHash": "e733eef0bf5ef6e2afc87d0d506aa058e4114c7d93f5b38735de9742cbe6aaf5",
@@ -755,14 +755,14 @@
     },
     "r2_osusume": {
       "sourceHash": "a260c1caf7c869d06999ddeeebd90001a4b69dfefce9f3fe00598480e8553322",
-      "mp3Sha256": "9682f09d50e893821c1b61e1e4a683a8f984b683bf37d6149f2087e83c6a8c65",
+      "mp3Sha256": "72c2459670c404990e48e37b52e8ea4483c392d3e8ea625150ad47cf4a88248f",
       "text": "ほんじつの味噌ラーメンがおすすめです。",
       "voice": "local",
       "audioUrl": "audio/r2_osusume.mp3",
       "slowUrl": "audio/r2_osusume_slow.mp3",
-      "bytes": 18434,
+      "bytes": 18016,
       "characterCost": 19,
-      "requestId": "KYAaaAldQxV9tq62giGT"
+      "requestId": "IRtDM2Go4wigBUb4TwwV"
     },
     "r3_sanbansen": {
       "sourceHash": "9fdab0e0fb287f2d329d8db40cce6a263f75193aa97eae7afff0cb7154314ba8",
@@ -788,25 +788,25 @@
     },
     "r3_migi": {
       "sourceHash": "7380de872dc9d51e7be9bf0d66525db46eec8cd162126b4f1e274d5040d7737d",
-      "mp3Sha256": "0c4a9981bdc0c45a925b1e8b72c6bd54d0c57af4de588799e1d3fa459db2fced",
+      "mp3Sha256": "643e6f26f4b3462edd38141222ee15b744294c56364e32164c4de2e35367c081",
       "text": "まっすぐ行って、右です。",
       "voice": "local",
       "audioUrl": "audio/r3_migi.mp3",
       "slowUrl": "audio/r3_migi_slow.mp3",
-      "bytes": 13209,
-      "characterCost": 12,
-      "requestId": "Ekol3IAaJU2CI8CDH1yD"
+      "bytes": 13836,
+      "characterCost": 13,
+      "requestId": "S37XwX1zm6oyjsRv5ZGc"
     },
     "r3_tsugi_eki": {
       "sourceHash": "a8d536887e155fdaeec037b3b76f4bc04440fb80412cc736da8bc975d54c624b",
-      "mp3Sha256": "87734465f1cf5719dfc92cafc5f7d0c815469a6a3dbce06d31a34eb4936c761f",
+      "mp3Sha256": "7e4e62be715429616f3b8657a60fbee993630ecd8858fba362b17bcb68f4bbfb",
       "text": "次の駅で降りてください。",
       "voice": "local",
       "audioUrl": "audio/r3_tsugi_eki.mp3",
       "slowUrl": "audio/r3_tsugi_eki_slow.mp3",
-      "bytes": 15090,
-      "characterCost": 12,
-      "requestId": "6dQ0H8AnYc6eM7eEdI2e"
+      "bytes": 14672,
+      "characterCost": 14.000000000000002,
+      "requestId": "xXtC8gFr9CsgkwxGWQti"
     },
     "r4_tetsudai": {
       "sourceHash": "500aeaa0d326dd1a2f8b2bd589645d885f87d564dba5761598bb3a9597f9211b",
@@ -832,14 +832,14 @@
     },
     "r4_kaado_ok": {
       "sourceHash": "deb60599dff1ab4a2171b5b3b7d2186f4ef6ac477e9a1dbc087d6025c827b08f",
-      "mp3Sha256": "139b1fe69ab9f50a17e856e92ef32af65d4fb0fbac5d8bbd1b5d570c9a7db7c4",
+      "mp3Sha256": "970211d5cb2d863ca3a5c84d88d7bd8e7e01cb7abf7a30bea7eafe9d56eb0324",
       "text": "タッチ決済も使えます。",
       "voice": "local",
       "audioUrl": "audio/r4_kaado_ok.mp3",
       "slowUrl": "audio/r4_kaado_ok_slow.mp3",
       "bytes": 14254,
-      "characterCost": 10.999999999999998,
-      "requestId": "lrEBb6YDSi4OH7HHdMFx"
+      "characterCost": 14.000000000000002,
+      "requestId": "5kkUz8HjERHy04ZdTZKd"
     },
     "r4_goji_made": {
       "sourceHash": "e6076eaf22c57fd46515cf6069bf74cab69941c0872b9b007cf0949a07eafe2d",
@@ -887,14 +887,14 @@
     },
     "r5_wifi_pass": {
       "sourceHash": "a9dd3ad77ff7729fec291f6266b085b67d2d0bfbb5dc85ca38fa254fd6d9f30f",
-      "mp3Sha256": "e8a3d712bbc2ae022d3f61b7daaf7ca7372685028badb87277bc074da60fd3bb",
+      "mp3Sha256": "045fd67150cfecac3b36a70b2f6545d7ce46f284b726381b123fb3578cb08a08",
       "text": "パスワードは紙に書いてあります。",
       "voice": "local",
       "audioUrl": "audio/r5_wifi_pass.mp3",
       "slowUrl": "audio/r5_wifi_pass_slow.mp3",
-      "bytes": 15717,
-      "characterCost": 16,
-      "requestId": "zVogsY705iCGpsv05k9H"
+      "bytes": 16971,
+      "characterCost": 17,
+      "requestId": "dMivvPhr1aAaOSrmBPs7"
     },
     "r6_ii_yo": {
       "sourceHash": "cc7bc8d2edf29379336e0f384a9e4a0f2bb864c10068c7cdf95408cac392ddbe",
@@ -909,14 +909,14 @@
     },
     "r6_doko_kara": {
       "sourceHash": "e3bdba1ba5e940d819ab9862eb920243fcaf362cecc30729a5d45dfbf48f4d17",
-      "mp3Sha256": "292cb3e73f4024c98f47cb40bb087f02104e35bcabf6efcd8dcea31d040aa39f",
+      "mp3Sha256": "a1eef3ea02e19307dd06bb19817fb0bec0847913624b7bc73c46e89bb87c8460",
       "text": "どちらから来られましたか？",
       "voice": "local",
       "audioUrl": "audio/r6_doko_kara.mp3",
       "slowUrl": "audio/r6_doko_kara_slow.mp3",
       "bytes": 14254,
       "characterCost": 13,
-      "requestId": "fLalOEHPGWI5WWjLRrrR"
+      "requestId": "YmfJ5B14x6TImaYaLOGB"
     },
     "r6_hajimete_q": {
       "sourceHash": "1d6cb21dabd8551d1e7819e32e8b1a57195569cd5b42f6941fdd92a675ebd70a",
@@ -964,25 +964,25 @@
     },
     "cr_sushi": {
       "sourceHash": "547f86aabd51571956667b19c1f37f5bad1b2d7d9ca0c5912283449d9b9ec194",
-      "mp3Sha256": "39e11b8c013885b8af09e975a6872cfebac1c0045876889b9d8187e23e1429c7",
+      "mp3Sha256": "a7fec7dfc2db895cb1a62934333916c26404df62ff82e391138b2b808881697e",
       "text": "寿司",
       "voice": "local",
       "audioUrl": "audio/cr_sushi.mp3",
       "slowUrl": "audio/cr_sushi_slow.mp3",
       "bytes": 7567,
       "characterCost": 2,
-      "requestId": "LMeoRjIMdy7gqphNfpwR"
+      "requestId": "HflWcNua5pdYbrgtgPwh"
     },
     "cr_eki": {
       "sourceHash": "2d7ff6750c867887a4175c4e1f4931c9c0405b2b3dbab68040b53f98f027a9b8",
-      "mp3Sha256": "7a9f640528235edb0280816e979dae92507174ddff100fc317b7ba51f85fb54d",
+      "mp3Sha256": "7e691f22deb06746f4ced6294744a297d86847ed2189eb0eee9370f5945fd8de",
       "text": "駅",
       "voice": "local",
       "audioUrl": "audio/cr_eki.mp3",
       "slowUrl": "audio/cr_eki_slow.mp3",
-      "bytes": 5477,
-      "characterCost": 1,
-      "requestId": "Lp3xirVRPYXMC0BtVtJU"
+      "bytes": 6940,
+      "characterCost": 2,
+      "requestId": "i9JEsi5fK4xIwS91JJDW"
     },
     "cr_ocha": {
       "sourceHash": "2f2e0c7b1dc66ecce63d0e1d0a5928810f72931e0434186f7bf422df946f3b82",
@@ -1008,14 +1008,14 @@
     },
     "cr_toukyou": {
       "sourceHash": "e668ab6c9db7b7fea07f8faa3abbe484fd672761b480751e0db7db2a9433d991",
-      "mp3Sha256": "51758a0f90ca9914482cdb67be7dc71c828e17998559d39cca9ef5abad48aec2",
+      "mp3Sha256": "07cbc5edcadc5a07d23ff892a70bfc50669f2cdd8e952f7c2bf1aa0548290283",
       "text": "東京",
       "voice": "local",
       "audioUrl": "audio/cr_toukyou.mp3",
       "slowUrl": "audio/cr_toukyou_slow.mp3",
-      "bytes": 7567,
-      "characterCost": 2,
-      "requestId": "WjFRhRbb9ce0Ss0QZTxi"
+      "bytes": 7985,
+      "characterCost": 5,
+      "requestId": "rOI1IRRmUieNobiLHeq0"
     },
     "cr_ramen": {
       "sourceHash": "5d5ef73cec92a7285e193d62e0d5778efa2747e081d60b895d172788cccd0573",
@@ -1041,25 +1041,25 @@
     },
     "cr_kippu": {
       "sourceHash": "240ddf7a92d94b18864d0f057f63906199d68d50ef7ad3342668d803d9fa03c8",
-      "mp3Sha256": "b55573fc358c9de228d5073782d2f6f2b129a8c0076c0544b5d1441bf75ba06a",
+      "mp3Sha256": "81af22614a421dd3efc5774e8ff3a72845d3c87bfa7ad476585676933f60f439",
       "text": "切符",
       "voice": "traveler",
       "audioUrl": "audio/cr_kippu.mp3",
       "slowUrl": "audio/cr_kippu_slow.mp3",
-      "bytes": 7567,
-      "characterCost": 2,
-      "requestId": "or2R3S8xHQdv1HkrSLa8"
+      "bytes": 8403,
+      "characterCost": 3,
+      "requestId": "i2FF05s3xV7e4KQN9o36"
     },
     "cr_matcha": {
       "sourceHash": "b28df4303ef68c177606945009e2bb91dafcfc0f24f55c80770cd247f91890a2",
-      "mp3Sha256": "ee181a76fcdf0dfd9fe54759701f3adb001f1abff2de35c2eef2f03d62b87a20",
+      "mp3Sha256": "2b80ccca0829c71a201febaff281425e29bd3b36857336981346c101a9155162",
       "text": "抹茶",
       "voice": "traveler",
       "audioUrl": "audio/cr_matcha.mp3",
       "slowUrl": "audio/cr_matcha_slow.mp3",
-      "bytes": 7149,
-      "characterCost": 2,
-      "requestId": "YDIKYOwogqHUrSVOLF5n"
+      "bytes": 8403,
+      "characterCost": 4,
+      "requestId": "HXlcWujdaDi9oAVDnSfz"
     },
     "cr_chotto": {
       "sourceHash": "56c92253d985b3e2719ef97e59c9ece322fadebb488659de3be24193be8c2451",
@@ -1217,25 +1217,25 @@
     },
     "ls_asagohan": {
       "sourceHash": "03205a5e02041b93b79b2757bbdaeb591e60187fce2a44f6a285d533cb322c12",
-      "mp3Sha256": "498e205406f60c1012dec9ec91b9b337b21fa52051087a0948e64c314d3eb22c",
+      "mp3Sha256": "11c882fea42a8b3209c6121e36bf1c54f50a24d6c8e27792c8a73d196ddbdf06",
       "text": "朝ごはんはなんじですか？",
       "voice": "traveler",
       "audioUrl": "audio/ls_asagohan.mp3",
       "slowUrl": "audio/ls_asagohan_slow.mp3",
-      "bytes": 13209,
-      "characterCost": 12,
-      "requestId": "P1Ct5wpjO3baVaDBxGU4"
+      "bytes": 13627,
+      "characterCost": 13,
+      "requestId": "9KBONSpfAUajPjM9bjrn"
     },
     "ls_shitsurei": {
       "sourceHash": "4ee0e78a3905c6ab1b06a6f4871e2bab2491a0ef29adf12c42c0c517b44cd8a8",
-      "mp3Sha256": "f1ebc988b3e4feed1f3c1d6f56e57894fcea5c663b799db526dc39ecd0076be1",
+      "mp3Sha256": "4742559c568a35c2decff27023053449097e131ceab6925be1af2102161002f2",
       "text": "失礼します。",
       "voice": "traveler",
       "audioUrl": "audio/ls_shitsurei.mp3",
       "slowUrl": "audio/ls_shitsurei_slow.mp3",
-      "bytes": 9448,
-      "characterCost": 6,
-      "requestId": "7b8hn2s9Wwl8EErk2XZz"
+      "bytes": 10910,
+      "characterCost": 8,
+      "requestId": "T6HFZdPwK9nvuLDhS0Rs"
     }
   }
 }
